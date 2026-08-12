@@ -18,8 +18,7 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 ## Giai đoạn 1 — Khảo sát site gốc (Reconnaissance)
 
 - ✅ Khảo sát cấu trúc điều hướng (6 trang + link Bảo mật thông tin ở footer)
-- ✅ Lấy nội dung text thật của cả 7 trang (Trang chủ, Giới thiệu, Thực đơn, Đặt bàn, Album ảnh, Liên hệ — chưa lấy Bảo mật thông tin)
-- ⬜ Lấy nội dung text trang Bảo mật thông tin
+- ✅ Lấy nội dung text thật của cả 7 trang (Trang chủ, Giới thiệu, Thực đơn, Đặt bàn, Album ảnh, Liên hệ, Bảo mật thông tin)
 - ⬜ Screenshot full-page desktop (1440px) + mobile (390px) từng trang
 - ⬜ Trích xuất font (Google Fonts / self-hosted) qua computed style
 - ⬜ Trích xuất bảng màu (colors) qua computed style

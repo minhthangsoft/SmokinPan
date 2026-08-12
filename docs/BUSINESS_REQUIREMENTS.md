@@ -58,7 +58,14 @@ Tài liệu này mô tả nghiệp vụ thực tế của từng trang/chức n�
 ## Trang Bảo mật thông tin (`/bao-mat-thong-tin`)
 
 - Trang tĩnh, chỉ link từ Footer (không có trong menu chính)
-- Nội dung lấy thật từ site gốc trong giai đoạn trích xuất
+- Nội dung thật (lấy từ site gốc 2026-08-12), gồm mở đầu + 6 mục hỏi-đáp:
+  1. Những thông tin cá nhân nào được thu thập? — tên, email khi đăng ký nhận bản tin
+  2. Khi nào thông tin được thu thập? — khi đăng ký thành viên/bản tin
+  3. Thông tin được lưu trong bao lâu? — đến khi người dùng yêu cầu hủy
+  4. Thông tin của bạn được dùng làm gì? — nâng cao chất lượng bài viết; gửi email khuyến mại định kỳ
+  5. Bảo vệ thông tin khách truy cập — dùng chứng chỉ SSL
+  6. Các bên thứ ba — không bán/trao đổi/chuyển giao thông tin cho bên thứ ba
+- Nội dung đầy đủ (verbatim) đặt trong View `Views/Privacy/Index.cshtml`, không cần bảng DB riêng (trang tĩnh).
 
 ## Khu vực Admin (`/admin/*`)
 
