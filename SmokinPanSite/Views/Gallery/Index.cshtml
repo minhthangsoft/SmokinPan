@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Album ảnh";
+
+    var groups = new[]
+    {
+        ("Album ảnh không gian quán - 37 Quang Trung", "37-quang-trung/tong-quan"),
+        ("Không gian tầng 1 - 37 Quang Trung", "37-quang-trung/tang-1"),
+        ("Không gian tầng 2 - 37 Quang Trung", "37-quang-trung/tang-2"),
+        ("Phòng VIP - 37 Quang Trung", "37-quang-trung/phong-vip"),
+        ("Album ảnh không gian quán - 145 Hoàng Cầu", "145-hoang-cau/tong-quan"),
+        ("Không gian tầng 1 - 145 Hoàng Cầu", "145-hoang-cau/tang-1"),
+        ("Không gian tầng 2 - 145 Hoàng Cầu", "145-hoang-cau/tang-2"),
+        ("Phòng VIP - 145 Hoàng Cầu", "145-hoang-cau/phong-vip"),
+    };
+}
+
+<section class="mx-auto max-w-6xl px-4 py-16">
+  <h1 class="text-center text-3xl font-bold text-emerald-900">Không gian quán</h1>
+  <div class="mt-8 grid gap-8 md:grid-cols-2">
+    @foreach (var (title, slug) in groups)
+    {
+      <figure>
+        <img src="/images/gallery/@(slug).jpg" alt="@title" class="aspect-video w-full rounded object-cover bg-gray-200" />
+        <figcaption class="mt-2 text-sm text-gray-600">
+          @title — Quý khách vui lòng Click Ảnh để xem rõ chi tiết hơn
+        </figcaption>
+      </figure>
+    }
+  </div>
+</section>
