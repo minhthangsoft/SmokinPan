@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using SmokinPanSite.Models;
 
@@ -35,5 +36,13 @@ public class HomeController : Controller
         };
 
         return View(model);
+    }
+
+    // Trang hiển thị lỗi khi có exception 500 ở production (đích của UseExceptionHandler trong Program.cs).
+    // Last modified: 2026-08-12
+    [HttpGet("/Home/Error")]
+    public IActionResult Error()
+    {
+        return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
 }
