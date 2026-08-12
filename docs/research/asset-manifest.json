@@ -61,6 +61,16 @@
     ]
   },
   "albumAnh": {
-    "note": "TODO Task 4 — populate during Album anh page sweep, must map to the 8 (branch x area) slugs already used in GalleryController.cs"
+    "note": "One representative real photo per group, matching GalleryController.cs's existing 8-card structure exactly (slug order: 37-quang-trung/{tong-quan,tang-1,tang-2,phong-vip}, 145-hoang-cau/{tong-quan,tang-1,tang-2,phong-vip}).",
+    "groups": [
+      { "slug": "37-quang-trung/tong-quan", "title": "Album ảnh không gian quán - 37 Quang Trung", "src": "https://nhahangvian.com/wp-content/uploads/2025/09/DSC03994-1280x1920.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/37-quang-trung/tong-quan.jpg" },
+      { "slug": "37-quang-trung/tang-1", "title": "Không gian tầng 1 - 37 Quang Trung", "src": "https://nhahangvian.com/wp-content/uploads/2025/09/VAD06506-1280x720.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/37-quang-trung/tang-1.jpg" },
+      { "slug": "37-quang-trung/tang-2", "title": "Không gian tầng 2 - 37 Quang Trung", "src": "https://nhahangvian.com/wp-content/uploads/2025/09/VAD06479-1280x720.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/37-quang-trung/tang-2.jpg" },
+      { "slug": "37-quang-trung/phong-vip", "title": "Phòng VIP - 37 Quang Trung", "src": "https://nhahangvian.com/wp-content/uploads/2025/09/VAD06481-1280x720.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/37-quang-trung/phong-vip.jpg" },
+      { "slug": "145-hoang-cau/tong-quan", "title": "Album ảnh không gian quán - 145 Hoàng Cầu", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00009.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/145-hoang-cau/tong-quan.jpg" },
+      { "slug": "145-hoang-cau/tang-1", "title": "Không gian tầng 1 - 145 Hoàng Cầu", "src": "https://nhahangvian.com/wp-content/uploads/2023/07/DSC01913-1280x853.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/145-hoang-cau/tang-1.jpg" },
+      { "slug": "145-hoang-cau/tang-2", "title": "Không gian tầng 2 - 145 Hoàng Cầu", "src": "https://nhahangvian.com/wp-content/uploads/2023/07/DSC01895-1280x853.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/145-hoang-cau/tang-2.jpg" },
+      { "slug": "145-hoang-cau/phong-vip", "title": "Phòng VIP - 145 Hoàng Cầu", "src": "https://nhahangvian.com/wp-content/uploads/2023/07/DSC01861-1280x853.jpg", "localPath": "SmokinPanSite/wwwroot/images/gallery/145-hoang-cau/phong-vip.jpg" }
+    ]
   }
 }
