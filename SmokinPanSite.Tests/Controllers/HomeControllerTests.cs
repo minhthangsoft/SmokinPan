@@ -24,5 +24,6 @@ public class HomeControllerTests : IClassFixture<CustomWebApplicationFactory>
         Assert.Contains("Đặt bàn", body);
         Assert.Contains("Vị An", body);
         Assert.Contains("Gà nướng thảo mộc", body);
+        Assert.Contains("Hanoi Food Review", body);
     }
 }
