@@ -24,6 +24,29 @@
     "substituteHeadingBodyWeights": [500, 800, 900],
     "substituteNavFont": "Be Vietnam Pro",
     "substituteNavWeight": 500,
-    "reason": "Both original fonts carry licensing restrictions (Apple platform-only license; iCiel commercial per-domain license) that don't transfer to this new site. Inter is the standard free substitute for SF Pro Display; Be Vietnam Pro has strong Vietnamese diacritic support similar to the original nav font's role."
+    "reason": "Both original fonts carry licensing restrictions (Apple platform-only license; iCiel commercial per-domain license) that don't transfer to this new site. Inter is the standard free substitute for SF Pro Display; Be Vietnam Pro has strong Vietnamese diacritic support similar to the original nav font's role.",
+    "license": "Both substitute fonts are SIL Open Font License (free for any use, including commercial web embedding) — downloaded directly from Google Fonts (fonts.gstatic.com).",
+    "localFiles": {
+      "note": "Inter is served by Google Fonts as a variable font — one file covers the whole weight axis (confirmed: requesting weights 500/800/900 all returned the identical file URL), so only one file per subset/style is needed, not one per weight.",
+      "inter": {
+        "normal": {
+          "vietnamese": "SmokinPanSite/wwwroot/fonts/inter-variable-vietnamese.woff2",
+          "latin": "SmokinPanSite/wwwroot/fonts/inter-variable-latin.woff2",
+          "weightRange": "500 900"
+        },
+        "italic": {
+          "vietnamese": "SmokinPanSite/wwwroot/fonts/inter-variable-italic-vietnamese.woff2",
+          "latin": "SmokinPanSite/wwwroot/fonts/inter-variable-italic-latin.woff2",
+          "weightRange": "500 900"
+        }
+      },
+      "beVietnamPro": {
+        "normal": {
+          "vietnamese": "SmokinPanSite/wwwroot/fonts/be-vietnam-pro-500-vietnamese.woff2",
+          "latin": "SmokinPanSite/wwwroot/fonts/be-vietnam-pro-500-latin.woff2",
+          "weight": 500
+        }
+      }
+    }
   }
 }
