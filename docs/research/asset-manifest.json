@@ -27,6 +27,16 @@
       { "src": "https://nhahangvian.com/wp-content/uploads/2023/12/khong-gian-quan-3.png", "localPath": "SmokinPanSite/wwwroot/images/home/khong-gian-3.jpg" }
     ],
     "truyenThongImage": { "alt": "Hanoi Food Review", "src": "https://nhahangvian.com/wp-content/uploads/2023/10/SlideShow-scaled.jpg", "localPath": "SmokinPanSite/wwwroot/images/home/truyen-thong.jpg" },
+    "aboutMiniCarousel": {
+      "note": "5-image carousel embedded in the homepage's Ve chung toi section (class slick-about) — shares 2 images with the full Gioi thieu page gallery below (HAN00052, dji_fly...); reuse the same local files, don't download twice.",
+      "images": [
+        { "src": "https://nhahangvian.com/wp-content/uploads/2023/12/gioi-thieu-ve-vian.png", "localPath": "SmokinPanSite/wwwroot/images/about/banner.jpg" },
+        { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00061.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-han00061.jpg" },
+        { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00028.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-han00028.jpg" },
+        { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00052.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-han00052.jpg" },
+        { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/dji_fly_20230423_13644-PM_372_1682231877147_photo.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-drone.jpg" }
+      ]
+    },
     "testimonialAvatars": [
       { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/IMG_6389-scaled-e1685592770309.webp", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/1.webp" },
       { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/326574884_2339955262839693_3003353346613403931_n.jpeg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/2.jpeg" },
@@ -39,13 +49,15 @@
     ]
   },
   "gioiThieu": {
-    "note": "TODO Task 4 — populate during Gioi thieu page sweep",
-    "images": [
-      { "src": "https://nhahangvian.com/wp-content/uploads/2023/12/gioi-thieu-ve-vian.png", "localPath": "SmokinPanSite/wwwroot/images/about/banner.jpg" },
-      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00061.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-1.jpg" },
-      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00028.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-2.jpg" },
-      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00052.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-3.jpg" },
-      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/dji_fly_20230423_13644-PM_372_1682231877147_photo.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-4.jpg" }
+    "note": "Masonry gallery grid on the /gioi-thieu/ page itself (class item-album-1..7), separate from the homepage's 5-image mini-carousel above. Layout: 1 large (item-album-1) + 3 stacked (item-album-2/3/4) + 3 stacked (item-album-5/6/7), all with class hover-cursor-zoom-in — click any to open LightGallery lightbox.",
+    "galleryImages": [
+      { "position": "item-album-1", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00021.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/gallery-1.jpg" },
+      { "position": "item-album-2", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00025-1.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/gallery-2.jpg" },
+      { "position": "item-album-3", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/dji_fly_20230423_13644-PM_372_1682231877147_photo.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-drone.jpg" },
+      { "position": "item-album-4", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00011.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/gallery-4.jpg" },
+      { "position": "item-album-5", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00067.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/gallery-5.jpg" },
+      { "position": "item-album-6", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00052.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-han00052.jpg" },
+      { "position": "item-album-7", "src": "https://nhahangvian.com/wp-content/uploads/2023/04/IMG_3935.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/gallery-7.jpg" }
     ]
   },
   "albumAnh": {

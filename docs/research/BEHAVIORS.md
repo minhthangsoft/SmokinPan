@@ -16,8 +16,13 @@
 - Display/brand font (`iCielBC Downtown`, commercial — substituted with **Be Vietnam Pro**): used for nav links (24px/500) AND headings/h1 (confirmed on "Vị An – Cơm ngon tròn vị", 32px/500) — broader role than initially assumed from Task 1's nav-only sample.
 - Body font (`SFProDisplay`, Apple-restricted — substituted with **Inter**): body text, weights 500/800/900 + 500-italic.
 
-## Giới thiệu, Album ảnh, Đặt bàn, Liên hệ, Thực đơn, Bảo mật thông tin
-- Not yet swept — covered in Tasks 4-5.
+## Giới thiệu
+- **Photo gallery lightbox:** click-driven, library is **LightGallery** (`.lg-container`/`.lg-outer`/`.lg-backdrop` DOM, `lg` icon font). Verified live: click opens with black opaque backdrop + prev/next/close controls; close button works cleanly.
+- **Gallery grid layout:** asymmetric masonry (1 big photo + two 1-over-2 sub-grids) — see `docs/research/components/gallery-grid.spec.md`. 7 real photos, `hover-cursor-zoom-in` on each.
+- No separate carousel on this page — the gallery grid is static, only the lightbox is interactive.
+
+## Album ảnh, Đặt bàn, Liên hệ, Thực đơn, Bảo mật thông tin
+- Not yet swept — covered in Task 5 (forms/simple pages) and later in this task (Album ảnh, same session).
 
 ## Responsive Breakpoints
 - Not yet swept — covered in Task 7.
