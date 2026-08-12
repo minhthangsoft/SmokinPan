@@ -1,0 +1,26 @@
+@model AdminLoginViewModel
+@{
+    ViewData["Title"] = "Đăng nhập Admin";
+    Layout = "_AdminLayout";
+}
+
+<div class="mx-auto max-w-sm rounded bg-white p-6 shadow">
+  <h1 class="text-xl font-semibold text-emerald-900">Đăng nhập Admin</h1>
+
+  <div asp-validation-summary="ModelOnly" class="mt-2 text-sm text-red-600"></div>
+
+  <form asp-controller="AdminAccount" asp-action="Login" method="post" class="mt-4 space-y-4">
+    @Html.AntiForgeryToken()
+
+    <div>
+      <label asp-for="Username" class="block text-sm font-medium text-gray-700">Tên đăng nhập</label>
+      <input asp-for="Username" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+    </div>
+    <div>
+      <label asp-for="Password" class="block text-sm font-medium text-gray-700">Mật khẩu</label>
+      <input asp-for="Password" type="password" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+    </div>
+
+    <button type="submit" class="w-full rounded bg-emerald-800 px-4 py-2 text-white hover:bg-emerald-700">Đăng nhập</button>
+  </form>
+</div>
