@@ -1,0 +1,23 @@
+# Behaviors — nhahangvian.com
+
+## Site-wide
+- Site is WordPress-based, images lazy-loaded via `data-src`/`data-bg` attributes (real URL) with an inline SVG placeholder as the initial `src`/background.
+- Carousel library: **Slick Carousel** (jQuery plugin) — used for hero, homepage "Về chúng tôi" mini-gallery, "Không gian nhà hàng", and testimonials. All click-driven via dot navigation; no evidence of scroll-triggered fade-in animations (`data-aos`/`.wow`/`data-animation` — 0 matches found).
+- Header: `position: static`, no sticky/shrink/shadow-on-scroll behavior anywhere (confirmed via computed style diff at scrollY 0 vs 500px on the homepage).
+
+## Trang chủ
+- **Hero carousel:** 3 slides, click-driven via dots. Slide 1 has 3 circular "MICHELIN 2024/2025/2026" badge overlays + "Vị An vinh dự có mặt trong danh sách MICHELIN SELECTED 2026" text. Other slides have large display-font overlay text (e.g. "Đậm đà" + "HƯƠNG VỊ CƠM VIỆT").
+- **"Về chúng tôi" mini-carousel:** a separate, smaller 5-image carousel embedded within the About text section on the homepage (class `slick-about`) — same 5 images as the full `/gioi-thieu/` page gallery (shared asset, not a separate download).
+- **"Không gian nhà hàng" carousel:** 3 images (class `slick-3-item`), click-driven. Source-site alt-text bug: images are alt-tagged "Gỏi cuốn tôm 1/2/3" (dish alt text, mismatched — a pre-existing content bug on the live site, not something to intentionally replicate; use accurate alt text like "Không gian nhà hàng 1/2/3" in the rebuild).
+- **Testimonial carousel:** 8 slides, click-driven, class shows both `owl-carousel` and `slick-initialized` (leftover class from a past library migration — Slick is what's actually active).
+- **Dish grid:** static, no interaction. Bootstrap `col-6 col-md-3` responsive split (2-col below 768px, 4-col at/above) — already matches Plan 1's Tailwind `md:grid-cols-4` choice.
+
+## Font rendering (site-wide)
+- Display/brand font (`iCielBC Downtown`, commercial — substituted with **Be Vietnam Pro**): used for nav links (24px/500) AND headings/h1 (confirmed on "Vị An – Cơm ngon tròn vị", 32px/500) — broader role than initially assumed from Task 1's nav-only sample.
+- Body font (`SFProDisplay`, Apple-restricted — substituted with **Inter**): body text, weights 500/800/900 + 500-italic.
+
+## Giới thiệu, Album ảnh, Đặt bàn, Liên hệ, Thực đơn, Bảo mật thông tin
+- Not yet swept — covered in Tasks 4-5.
+
+## Responsive Breakpoints
+- Not yet swept — covered in Task 7.

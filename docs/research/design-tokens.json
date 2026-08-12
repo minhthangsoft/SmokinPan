@@ -18,12 +18,12 @@
   },
   "fonts": {
     "note": "Original site uses 2 commercially-licensed fonts we cannot legally re-host: SFProDisplay (Apple, platform-restricted license) and iCielBC Downtown (paid font from iCiel foundry). Per user decision (2026-08-12), both are substituted with free, visually-similar, self-hostable Google Fonts instead.",
-    "originalHeadingBodyFont": "SFProDisplay (weights 500, 800, 900, 500-italic) — used for headings and body text",
-    "originalNavFont": "iCielBC Downtown (weight 500) — used for nav links only, 24px",
-    "substituteHeadingBodyFont": "Inter",
-    "substituteHeadingBodyWeights": [500, 800, 900],
-    "substituteNavFont": "Be Vietnam Pro",
-    "substituteNavWeight": 500,
+    "originalDisplayFont": "iCielBC Downtown (weight 500) — used for nav links (24px) AND section headings/h1 (32px), e.g. 'Vị An – Cơm ngon tròn vị'. This is the brand/display font, more prominent than first assumed.",
+    "originalBodyFont": "SFProDisplay (weights 500, 800, 900, 500-italic) — used for body text and secondary emphasis",
+    "substituteDisplayFont": "Be Vietnam Pro — used for nav AND headings/h1 (replaces iCielBC Downtown's role)",
+    "substituteDisplayWeight": 500,
+    "substituteBodyFont": "Inter",
+    "substituteBodyWeights": [500, 800, 900],
     "reason": "Both original fonts carry licensing restrictions (Apple platform-only license; iCiel commercial per-domain license) that don't transfer to this new site. Inter is the standard free substitute for SF Pro Display; Be Vietnam Pro has strong Vietnamese diacritic support similar to the original nav font's role.",
     "license": "Both substitute fonts are SIL Open Font License (free for any use, including commercial web embedding) — downloaded directly from Google Fonts (fonts.gstatic.com).",
     "localFiles": {
