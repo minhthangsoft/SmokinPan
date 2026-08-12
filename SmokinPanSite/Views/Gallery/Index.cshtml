@@ -1,0 +1,20 @@
+@model GalleryViewModel
+
+@{
+    ViewData["Title"] = "Album ảnh";
+}
+
+<section class="mx-auto max-w-6xl px-4 py-16">
+  <h1 class="text-center text-3xl font-bold text-emerald-900">Không gian quán</h1>
+  <div class="mt-8 grid gap-8 md:grid-cols-2">
+    @foreach (var group in Model.Groups)
+    {
+      <figure>
+        <img src="/images/gallery/@(group.ImageSlug).jpg" alt="@group.Title" class="aspect-video w-full rounded object-cover bg-gray-200" />
+        <figcaption class="mt-2 text-sm text-gray-600">
+          @group.Title — Quý khách vui lòng Click Ảnh để xem rõ chi tiết hơn
+        </figcaption>
+      </figure>
+    }
+  </div>
+</section>

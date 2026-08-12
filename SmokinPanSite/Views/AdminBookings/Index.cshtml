@@ -1,0 +1,33 @@
+@model IReadOnlyList<BookingRequest>
+@{
+    ViewData["Title"] = "Yêu cầu đặt bàn";
+    Layout = "_AdminLayout";
+}
+
+<h1 class="text-xl font-semibold text-emerald-900">Yêu cầu đặt bàn</h1>
+
+<table class="mt-4 w-full border-collapse bg-white text-sm shadow">
+  <thead>
+    <tr class="border-b bg-gray-50 text-left">
+      <th class="px-4 py-2">Ngày gửi</th>
+      <th class="px-4 py-2">Họ tên</th>
+      <th class="px-4 py-2">SĐT</th>
+      <th class="px-4 py-2">Cơ sở</th>
+      <th class="px-4 py-2">Ngày/Giờ đặt</th>
+      <th class="px-4 py-2">Số khách</th>
+    </tr>
+  </thead>
+  <tbody>
+    @foreach (var b in Model)
+    {
+      <tr class="border-b">
+        <td class="px-4 py-2">@b.CreatedAt.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</td>
+        <td class="px-4 py-2">@b.FullName</td>
+        <td class="px-4 py-2">@b.Phone</td>
+        <td class="px-4 py-2">@(b.Branch == Branch.HoangCau ? "145 Hoàng Cầu" : "37 Quang Trung")</td>
+        <td class="px-4 py-2">@b.ReservationDate.ToString("dd/MM/yyyy") @b.ReservationTime.ToString("HH:mm")</td>
+        <td class="px-4 py-2">@b.AdultCount người lớn, @b.ChildCount trẻ em</td>
+      </tr>
+    }
+  </tbody>
+</table>

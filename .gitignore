@@ -1,1 +1,8 @@
+bin/
+obj/
+.vs/
+node_modules/
+SmokinPanSite/wwwroot/css/site.css
+*.user
+*.suo
 .worktrees/

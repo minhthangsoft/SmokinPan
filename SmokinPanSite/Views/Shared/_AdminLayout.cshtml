@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>@ViewData["Title"] | Admin Vị An</title>
+  <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <header class="bg-white shadow px-4 py-3 flex items-center gap-4">
+    <a asp-controller="AdminBookings" asp-action="Index" class="text-emerald-800 hover:underline">Đặt bàn</a>
+    <a asp-controller="AdminContacts" asp-action="Index" class="text-emerald-800 hover:underline">Liên hệ</a>
+    <form asp-controller="AdminAccount" asp-action="Logout" method="post" class="inline">
+      @Html.AntiForgeryToken()
+      <button type="submit" class="text-emerald-800 hover:underline">Đăng xuất</button>
+    </form>
+  </header>
+  <div class="mx-auto max-w-5xl px-4 py-8">
+    @RenderBody()
+  </div>
+  <script src="~/lib/jquery/dist/jquery.min.js"></script>
+  @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

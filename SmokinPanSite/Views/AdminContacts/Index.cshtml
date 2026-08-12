@@ -1,0 +1,31 @@
+@model IReadOnlyList<ContactMessage>
+@{
+    ViewData["Title"] = "Tin nhắn liên hệ";
+    Layout = "_AdminLayout";
+}
+
+<h1 class="text-xl font-semibold text-emerald-900">Tin nhắn liên hệ</h1>
+
+<table class="mt-4 w-full border-collapse bg-white text-sm shadow">
+  <thead>
+    <tr class="border-b bg-gray-50 text-left">
+      <th class="px-4 py-2">Ngày gửi</th>
+      <th class="px-4 py-2">Họ tên</th>
+      <th class="px-4 py-2">SĐT</th>
+      <th class="px-4 py-2">Email</th>
+      <th class="px-4 py-2">Nội dung</th>
+    </tr>
+  </thead>
+  <tbody>
+    @foreach (var c in Model)
+    {
+      <tr class="border-b">
+        <td class="px-4 py-2">@c.CreatedAt.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</td>
+        <td class="px-4 py-2">@c.FullName</td>
+        <td class="px-4 py-2">@c.Phone</td>
+        <td class="px-4 py-2">@c.Email</td>
+        <td class="px-4 py-2">@c.Message</td>
+      </tr>
+    }
+  </tbody>
+</table>

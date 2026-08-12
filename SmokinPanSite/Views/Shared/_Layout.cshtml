@@ -1,0 +1,18 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>@ViewData["Title"] | Vị An - Cơm ngon tròn vị</title>
+  <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body class="text-gray-800">
+  <partial name="_Header" />
+  <main>
+    @RenderBody()
+  </main>
+  <partial name="_Footer" />
+  <script src="~/lib/jquery/dist/jquery.min.js"></script>
+  @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
