@@ -16,6 +16,8 @@ public class ContactController : Controller
         _db = db;
     }
 
+    // Hiển thị form liên hệ trống, hoặc thông báo thành công sau khi submit (TempData).
+    // Last modified: 2026-08-12
     [HttpGet("")]
     public IActionResult Index()
     {
