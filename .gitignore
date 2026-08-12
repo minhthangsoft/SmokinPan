@@ -2,6 +2,7 @@ bin/
 obj/
 .vs/
 node_modules/
-wwwroot/css/site.css
+SmokinPanSite/wwwroot/css/site.css
 *.user
 *.suo
+.worktrees/
