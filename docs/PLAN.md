@@ -29,26 +29,26 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 
 ## Giai đoạn 2 — Nền tảng dự án (Foundation)
 
-- ⬜ Scaffold project ASP.NET Core MVC (.NET 10)
-- ⬜ Setup Tailwind v4 qua npm (`package.json`, `tailwind.config`, `Styles/input.css`, script `build:css`/`watch:css`)
-- ⬜ Cấu hình EF Core + connection string SQL Server
-- ⬜ Migration đầu tiên: `BookingRequest`, `ContactMessage`
-- ⬜ Cấu hình Cookie Authentication cho admin
-- ⬜ Tải font thật, cấu hình trong CSS
-- ⬜ Tải ảnh/asset chung (logo, favicon) vào `wwwroot/images/`
-- ⬜ `dotnet build` pass lần đầu
+- ✅ Scaffold project ASP.NET Core MVC (.NET 10)
+- ✅ Setup Tailwind v4 qua npm (`package.json`, `tailwind.config`, `Styles/input.css`, script `build:css`/`watch:css`)
+- ✅ Cấu hình EF Core + connection string SQL Server
+- ✅ Migration đầu tiên: `BookingRequest`, `ContactMessage`
+- ✅ Cấu hình Cookie Authentication cho admin
+- ✅ Tải font thật, cấu hình trong CSS
+- ✅ Tải ảnh/asset chung (logo, favicon) vào `wwwroot/images/`
+- ✅ `dotnet build` pass lần đầu
 
 ## Giai đoạn 3 — Xây từng trang
 
-- ⬜ Layout chung: `_Layout`, `_Header`, `_Footer`, `_CartDrawer`, `_Lightbox`
-- ⬜ Trang chủ (`/`)
-- ⬜ Giới thiệu (`/gioi-thieu`)
-- ⬜ Thực đơn (`/thuc-don`) — stub
-- ⬜ Đặt bàn (`/dat-ban`) — form + lưu DB
-- ⬜ Album ảnh (`/album-anh`)
-- ⬜ Liên hệ (`/lien-he`) — form + lưu DB
-- ⬜ Bảo mật thông tin (`/bao-mat-thong-tin`)
-- ⬜ Admin: `/admin/login`, `/admin/bookings`, `/admin/contacts`, `/admin/logout`
+- ✅ Layout chung: `_Layout`, `_Header`, `_Footer`, `_CartDrawer`, `_Lightbox`
+- ✅ Trang chủ (`/`)
+- ✅ Giới thiệu (`/gioi-thieu`)
+- ✅ Thực đơn (`/thuc-don`) — stub
+- ✅ Đặt bàn (`/dat-ban`) — form + lưu DB
+- ✅ Album ảnh (`/album-anh`)
+- ✅ Liên hệ (`/lien-he`) — form + lưu DB
+- ✅ Bảo mật thông tin (`/bao-mat-thong-tin`)
+- ✅ Admin: `/admin/login`, `/admin/bookings`, `/admin/contacts`, `/admin/logout`
 
 ## Giai đoạn 4 — Hoàn thiện
 
