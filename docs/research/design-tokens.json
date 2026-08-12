@@ -1,0 +1,29 @@
+{
+  "colors": {
+    "headerBg": "rgb(110, 69, 59)",
+    "headerBgHex": "#6E453B",
+    "footerBg": "rgb(100, 71, 63)",
+    "footerBgHex": "#64473F",
+    "bodyText": "rgb(33, 37, 41)",
+    "bodyTextHex": "#212529",
+    "bodyBg": "rgb(255, 255, 255)",
+    "headingColor": "rgb(110, 69, 59)",
+    "headingColorHex": "#6E453B",
+    "navLinkColor": "rgb(255, 255, 255)",
+    "primaryButtonBg": "rgb(110, 69, 59)",
+    "primaryButtonBgHex": "#6E453B",
+    "primaryButtonColor": "rgb(255, 255, 255)",
+    "primaryButtonBorderRadius": "6px",
+    "footerText": "rgb(255, 255, 255)"
+  },
+  "fonts": {
+    "note": "Original site uses 2 commercially-licensed fonts we cannot legally re-host: SFProDisplay (Apple, platform-restricted license) and iCielBC Downtown (paid font from iCiel foundry). Per user decision (2026-08-12), both are substituted with free, visually-similar, self-hostable Google Fonts instead.",
+    "originalHeadingBodyFont": "SFProDisplay (weights 500, 800, 900, 500-italic) — used for headings and body text",
+    "originalNavFont": "iCielBC Downtown (weight 500) — used for nav links only, 24px",
+    "substituteHeadingBodyFont": "Inter",
+    "substituteHeadingBodyWeights": [500, 800, 900],
+    "substituteNavFont": "Be Vietnam Pro",
+    "substituteNavWeight": 500,
+    "reason": "Both original fonts carry licensing restrictions (Apple platform-only license; iCiel commercial per-domain license) that don't transfer to this new site. Inter is the standard free substitute for SF Pro Display; Be Vietnam Pro has strong Vietnamese diacritic support similar to the original nav font's role."
+  }
+}

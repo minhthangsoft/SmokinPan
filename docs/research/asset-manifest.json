@@ -1,0 +1,54 @@
+{
+  "note": "Image URLs extracted via data-src/data-bg attributes (site uses lazy-loading, the src attribute itself only holds an SVG placeholder). localPath fields are filled in during Task 6 (asset download) once all pages have been swept.",
+  "favicon": {
+    "src": "https://nhahangvian.com/wp-content/themes/vian/images/favicon.png",
+    "sizes": "32x32",
+    "localPath": "SmokinPanSite/wwwroot/favicon.ico"
+  },
+  "logo": {
+    "src": "https://nhahangvian.com/wp-content/themes/vian/images/nhahangvian-logo.png",
+    "localPath": "SmokinPanSite/wwwroot/images/logo.png"
+  },
+  "home": {
+    "heroSlides": [
+      { "src": "https://nhahangvian.com/wp-content/uploads/2026/06/Banner-Michelin-01-scaled.jpg", "localPath": "SmokinPanSite/wwwroot/images/home/hero-1.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2026/06/Banner-Michelin-02-scaled.jpg", "localPath": "SmokinPanSite/wwwroot/images/home/hero-2.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2025/08/Dam-da-huong-vi-viet-025-scaled.jpg", "localPath": "SmokinPanSite/wwwroot/images/home/hero-3.jpg" }
+    ],
+    "dishes": [
+      { "alt": "Gà nướng thảo mộc", "src": "https://nhahangvian.com/wp-content/uploads/2026/01/Anh-do-an-01-1.png", "localPath": "SmokinPanSite/wwwroot/images/dishes/ga-nuong-thao-moc.jpg" },
+      { "alt": "Cá quả nướng riềng mẻ", "src": "https://nhahangvian.com/wp-content/uploads/2026/01/Anh-do-an-02-1.png", "localPath": "SmokinPanSite/wwwroot/images/dishes/ca-qua-nuong-rieng-me.jpg" },
+      { "alt": "Nem rán", "src": "https://nhahangvian.com/wp-content/uploads/2026/01/Anh-do-an-03-1.png", "localPath": "SmokinPanSite/wwwroot/images/dishes/nem-ran.jpg" },
+      { "alt": "Gỏi cuốn tôm", "src": "https://nhahangvian.com/wp-content/uploads/2026/01/Anh-do-an-04-1.png", "localPath": "SmokinPanSite/wwwroot/images/dishes/goi-cuon-tom.jpg" }
+    ],
+    "khongGianCarousel": [
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/12/khong-gian-quan-1-1.png", "localPath": "SmokinPanSite/wwwroot/images/home/khong-gian-1.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/12/khong-gian-quan-2.png", "localPath": "SmokinPanSite/wwwroot/images/home/khong-gian-2.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/12/khong-gian-quan-3.png", "localPath": "SmokinPanSite/wwwroot/images/home/khong-gian-3.jpg" }
+    ],
+    "truyenThongImage": { "alt": "Hanoi Food Review", "src": "https://nhahangvian.com/wp-content/uploads/2023/10/SlideShow-scaled.jpg", "localPath": "SmokinPanSite/wwwroot/images/home/truyen-thong.jpg" },
+    "testimonialAvatars": [
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/IMG_6389-scaled-e1685592770309.webp", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/1.webp" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/326574884_2339955262839693_3003353346613403931_n.jpeg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/2.jpeg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/302042586_1867845080227256_7415056169517837654_n.jpeg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/3.jpeg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/284262669_3350368775184645_8996636384656265741_n.jpeg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/4.jpeg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/337290458_215563957808380_358253378760551903_n.jpeg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/5.jpeg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2025/08/a08e0c58fc44741a2d55-e1755140008988.jpg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/6.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/67389375_2440530422900588_1157371932539092992_n.jpeg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/7.jpeg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/06/347000393_296499052989902_4504508464358460947_n-e1685594046195.jpeg", "localPath": "SmokinPanSite/wwwroot/images/home/testimonials/8.jpeg" }
+    ]
+  },
+  "gioiThieu": {
+    "note": "TODO Task 4 — populate during Gioi thieu page sweep",
+    "images": [
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/12/gioi-thieu-ve-vian.png", "localPath": "SmokinPanSite/wwwroot/images/about/banner.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00061.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-1.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00028.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-2.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/HAN00052.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-3.jpg" },
+      { "src": "https://nhahangvian.com/wp-content/uploads/2023/04/dji_fly_20230423_13644-PM_372_1682231877147_photo.jpg", "localPath": "SmokinPanSite/wwwroot/images/about/photo-4.jpg" }
+    ]
+  },
+  "albumAnh": {
+    "note": "TODO Task 4 — populate during Album anh page sweep, must map to the 8 (branch x area) slugs already used in GalleryController.cs"
+  }
+}
