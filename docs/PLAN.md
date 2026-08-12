@@ -34,13 +34,13 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 - ✅ Cấu hình EF Core + connection string SQL Server
 - ✅ Migration đầu tiên: `BookingRequest`, `ContactMessage`
 - ✅ Cấu hình Cookie Authentication cho admin
-- ✅ Tải font thật, cấu hình trong CSS
-- ✅ Tải ảnh/asset chung (logo, favicon) vào `wwwroot/images/`
+- ⬜ Tải font thật, cấu hình trong CSS (chờ Giai đoạn 1 trích xuất font — Tailwind hiện dùng font mặc định)
+- ⬜ Tải ảnh/asset chung (logo, favicon) vào `wwwroot/images/` (chờ Giai đoạn 1 trích xuất asset — `wwwroot/images/` chưa tồn tại)
 - ✅ `dotnet build` pass lần đầu
 
 ## Giai đoạn 3 — Xây từng trang
 
-- ✅ Layout chung: `_Layout`, `_Header`, `_Footer`, `_CartDrawer`, `_Lightbox`
+- ✅ Layout chung: `_Layout`, `_Header`, `_Footer` (icon giỏ hàng chỉ là nút UI, chưa có `_CartDrawer`/`_Lightbox` riêng — chờ Giai đoạn 1 trích xuất ảnh trước khi xây các component này)
 - ✅ Trang chủ (`/`)
 - ✅ Giới thiệu (`/gioi-thieu`)
 - ✅ Thực đơn (`/thuc-don`) — stub
