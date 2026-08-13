@@ -19,17 +19,23 @@ function initCarousel(root) {
     return dot;
   });
 
+  // Cập nhật slide hiện tại và đánh dấu dot tương ứng.
+  // Last modified: 2026-08-13
   function show(index) {
     slides.forEach((slide, i) => slide.classList.toggle("is-active", i === index));
     dots.forEach((dot, i) => dot.classList.toggle("!bg-white", i === index));
     current = index;
   }
 
+  // Điều hướng đến slide được chỉ định và reset timer tự động phát.
+  // Last modified: 2026-08-13
   function goTo(index) {
     show(index);
     resetTimer();
   }
 
+  // Reset timer tự động phát carousel (dừng timer cũ và bắt đầu lại nếu autoplay được kích hoạt).
+  // Last modified: 2026-08-13
   function resetTimer() {
     if (timer) clearInterval(timer);
     if (autoplayMs > 0 && slides.length > 1) {
