@@ -25,8 +25,18 @@
 - Same lightbox mechanism as Giới thiệu (`hover-cursor-zoom-in` class + `data-src` lazy-load pattern identical) — reuses the shared Lightbox component, not re-verified by a second live click-test since the DOM signature is identical.
 - Each of the 8 groups (2 branches × 4 areas) appears to have its own mini-gallery of multiple photos on the live site; this rebuild's scope (per `docs/superpowers/specs/2026-08-12-nhahangvian-clone-design.md`) only needs one representative photo per group to match the existing `GalleryController.cs` structure — full per-group sub-galleries are not in scope.
 
-## Đặt bàn, Liên hệ, Thực đơn, Bảo mật thông tin
-- Not yet swept — covered in Task 5.
+## Đặt bàn
+- Real Contact Form 7 form (`.wpcf7-form`), fields: `bookingtime`, `diadiem` (2-branch select), `quantity`/`quantity_child` (number), `fullname`, `phone`, `message` (textarea, 3 rows). See `docs/research/components/booking-form.spec.md`.
+- Submit button styled via a `background-image` PNG graphic (`btn-submit.png`), not a solid CSS color — this explains the earlier "transparent primaryButtonBg" reading from Task 1's homepage color sample (that homepage CTA uses the same button graphic).
+
+## Liên hệ
+- **No contact form exists on the live page** — only a restaurant info block + Google Maps embed, confirmed by a full scroll pass and `document.querySelectorAll('form')` returning just the header search box. The project's contact form is an intentional addition beyond the pixel-clone (already locked into scope by `CLAUDE.md`/`BUSINESS_REQUIREMENTS.md`), so this doesn't change scope — it just means there's no live styling to extract for this specific form. Recommendation: style it identically to the real Đặt bàn form. See `docs/research/components/contact-form.spec.md`.
+
+## Thực đơn
+- **Correction to a prior assumption:** the live page is NOT a heading-only stub — it now shows a full real menu with multiple categories (Khai vị - Rau, Món chính, Trứng/Đậu, etc.) and per-item prices in two size options. `CLAUDE.md`'s locked scope still says "Thực đơn (stub)" — flagging this as an observed fact for the user to decide on, not acting on it unilaterally (scope is not this task's call to expand).
+
+## Bảo mật thông tin
+- Confirmed: heading + exactly 6 Q&A sections, headings match `docs/BUSINESS_REQUIREMENTS.md` verbatim. No structural changes since the 2026-08-12 transcription.
 
 ## Responsive Breakpoints
 - Not yet swept — covered in Task 7.
