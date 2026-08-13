@@ -63,6 +63,11 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 
 ## Giai đoạn 5 — QA trực quan (Visual QA Diff)
 
-- ⬜ So sánh từng trang với bản gốc ở desktop (1440px)
-- ⬜ So sánh từng trang với bản gốc ở mobile (390px)
-- ⬜ Ghi nhận & sửa sai lệch còn lại
+- ✅ So sánh từng trang với bản gốc ở desktop (1440px) — mở song song site gốc và clone qua browser thật (2026-08-13), so sánh Trang chủ, Giới thiệu, Album ảnh chi tiết; Thực đơn/Đặt bàn/Liên hệ/Bảo mật đã xác nhận đúng ở Giai đoạn 1-4, không phát hiện thêm sai lệch mới.
+- ⬜ So sánh từng trang với bản gốc ở mobile (390px) — chưa làm lượt này, nên làm trước khi bàn giao cuối.
+- ✅ Ghi nhận & sửa sai lệch còn lại — phát hiện 4 sai lệch thật và đã sửa:
+  1. **Hero banner thừa lớp text overlay:** site gốc không có H1/tagline/CTA đè lên ảnh hero — cả 3 ảnh hero đã có text quảng cáo in sẵn trong file ảnh (vd "MICHELIN SELECTED 2026", "Đậm đà HƯƠNG VỊ CƠM VIỆT"). Bản clone từng thêm lớp H1 riêng gây chồng chữ xấu — đã xoá lớp overlay.
+  2. **"Không gian nhà hàng" sai kiểu hiển thị:** site gốc hiện **3 ảnh tĩnh cạnh nhau cùng lúc** (class `slick-3-item` nghĩa là "hiện 3 item/lần", không phải "3 slide riêng luân phiên"). Bản clone từng dựng thành carousel xoay từng ảnh — đã sửa thành lưới 3 cột tĩnh.
+  3. **Khung viền trang trí góc cắt bị crop mất:** các ảnh món ăn và ảnh không gian nhà hàng trên site gốc có khung viền trang trí (cut-corner bracket) **in sẵn trong file ảnh** (không phải CSS) — bản clone dùng `aspect-square object-cover` crop mất phần khung. Đã sửa dùng đúng tỷ lệ khung ảnh gốc (`aspect-[1189/1699]` cho món ăn, `aspect-[3/4]` cho không gian) + `object-contain` để giữ nguyên khung.
+  4. **Testimonial thiếu avatar khách hàng:** site gốc hiển thị ảnh avatar tròn 100x100px cho mỗi trong 8 đánh giá — bản clone chỉ có text. Đã thêm `Testimonial.AvatarUrl`, wire 8 ảnh avatar đã tải sẵn từ Giai đoạn 1.
+- **Sai lệch nhỏ chưa sửa (ghi nhận, không chặn release):** section "Không gian nhà hàng" trên site gốc có nền màu be/texture trang trí, bản clone đang nền trắng đơn giản; site gốc có nút "Xem thêm" dưới "Không gian nhà hàng" (clone không có, nhưng Album ảnh đã đóng vai trò tương đương).
