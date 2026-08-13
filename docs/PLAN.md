@@ -52,11 +52,14 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 - ✅ Liên hệ (`/lien-he`) — form + lưu DB
 - ✅ Bảo mật thông tin (`/bao-mat-thong-tin`)
 - ✅ Admin: `/admin/login`, `/admin/bookings`, `/admin/contacts`, `/admin/logout`
+- ✅ Hero carousel, "Về chúng tôi" mini-carousel, "Không gian nhà hàng" carousel, testimonial carousel (autoplay + dots, `wwwroot/js/carousel.js`) — xem `docs/superpowers/plans/2026-08-13-visual-rebuild-plan.md`
+- ✅ Lightbox (Giới thiệu gallery + Album ảnh, `wwwroot/js/lightbox.js`) — click phóng to, prev/next, Escape, click nền để đóng
+- ✅ Mobile nav hamburger toggle (breakpoint 992px khớp site gốc)
 
 ## Giai đoạn 4 — Hoàn thiện
 
 - ⬜ Kiểm tra responsive (desktop/tablet/mobile) toàn bộ trang
-- ⬜ Kiểm tra tất cả hành vi tương tác (carousel, lightbox, form validate, admin login)
+- ✅ Kiểm tra tất cả hành vi tương tác (carousel, lightbox, form validate, admin login) — carousel/lightbox/nav-toggle đã kiểm tra thủ công qua browser ở từng task của Visual Rebuild plan; form validate/admin login đã có sẵn từ Foundation plan
 
 ## Giai đoạn 5 — QA trực quan (Visual QA Diff)
 
