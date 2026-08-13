@@ -61,6 +61,9 @@
   --color-brand-footer: #64473F;
   --color-brand-heading: #6E453B;
   --color-brand-body: #212529;
+
+  /* Override breakpoint lg mặc định (1024px) để khớp Bootstrap navbar-expand-lg (992px) của site gốc. Last modified: 2026-08-13 */
+  --breakpoint-lg: 62rem;
 }
 
 /* Trạng thái ẩn/hiện slide trong carousel (điều khiển bởi carousel.js). Last modified: 2026-08-13 */

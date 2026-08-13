@@ -26,7 +26,7 @@
     return el;
   }
 
-  // Mở lightbox và hiển thị group ảnh từ index được chỉ định.
+  // Mở lightbox, hiển thị group ảnh từ index chỉ định, và khóa scroll trang nền khi overlay đang mở.
   // Last modified: 2026-08-13
   function open(group, index) {
     currentGroup = group;
@@ -34,13 +34,16 @@
     if (!overlay) overlay = buildOverlay();
     overlay.classList.remove("hidden");
     overlay.classList.add("flex");
+    document.body.classList.add("overflow-hidden");
     render();
   }
 
-  // Cập nhật src ảnh phóng to theo currentIndex hiện tại.
+  // Cập nhật src và alt ảnh phóng to theo currentIndex hiện tại.
   // Last modified: 2026-08-13
   function render() {
-    overlay.querySelector(".lightbox-image").src = currentGroup[currentIndex];
+    const img = overlay.querySelector(".lightbox-image");
+    img.src = currentGroup[currentIndex].src;
+    img.alt = currentGroup[currentIndex].alt;
   }
 
   // Điều hướng ảnh với delta (±1), quay vòng trong group.
@@ -50,15 +53,20 @@
     render();
   }
 
-  // Đóng lightbox bằng ẩn overlay.
+  // Đóng lightbox bằng ẩn overlay và mở khóa lại scroll trang nền.
   // Last modified: 2026-08-13
   function close() {
     overlay.classList.add("hidden");
     overlay.classList.remove("flex");
+    document.body.classList.remove("overflow-hidden");
   }
 
+  // Xử lý Escape/ArrowLeft/ArrowRight khi lightbox đang mở; preventDefault để tránh cuộn trang nền theo phím mũi tên.
+  // Last modified: 2026-08-13
   document.addEventListener("keydown", (e) => {
     if (!overlay || overlay.classList.contains("hidden")) return;
+    if (e.key !== "Escape" && e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
     if (e.key === "Escape") close();
     if (e.key === "ArrowLeft") step(-1);
     if (e.key === "ArrowRight") step(1);
@@ -67,7 +75,7 @@
   document.querySelectorAll(".lightbox-trigger").forEach((trigger) => {
     const groupName = trigger.dataset.lightboxGroup;
     const groupEls = [...document.querySelectorAll(`.lightbox-trigger[data-lightbox-group="${groupName}"]`)];
-    const group = groupEls.map((el) => el.dataset.lightboxSrc);
+    const group = groupEls.map((el) => ({ src: el.dataset.lightboxSrc, alt: el.querySelector("img")?.alt || "" }));
     trigger.addEventListener("click", () => open(group, groupEls.indexOf(trigger)));
   });
 })();
