@@ -27,30 +27,30 @@
 
     <div>
       <label asp-for="FullName" class="block text-sm font-medium text-gray-700">Họ tên</label>
-      <input asp-for="FullName" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+      <input asp-for="FullName" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
       <span asp-validation-for="FullName" class="text-sm text-red-600"></span>
     </div>
 
     <div class="grid grid-cols-2 gap-4">
       <div>
         <label asp-for="Phone" class="block text-sm font-medium text-gray-700">Số điện thoại</label>
-        <input asp-for="Phone" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="Phone" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="Phone" class="text-sm text-red-600"></span>
       </div>
       <div>
         <label asp-for="Email" class="block text-sm font-medium text-gray-700">Email</label>
-        <input asp-for="Email" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="Email" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="Email" class="text-sm text-red-600"></span>
       </div>
     </div>
 
     <div>
       <label asp-for="Message" class="block text-sm font-medium text-gray-700">Nội dung</label>
-      <textarea asp-for="Message" rows="4" class="mt-1 w-full rounded border border-gray-300 px-3 py-2"></textarea>
+      <textarea asp-for="Message" rows="4" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2"></textarea>
       <span asp-validation-for="Message" class="text-sm text-red-600"></span>
     </div>
 
-    <button type="submit" class="rounded bg-brand-header px-6 py-3 text-white hover:opacity-90">Gửi liên hệ</button>
+    <button type="submit" class="rounded-md bg-brand-header px-6 py-3 text-white hover:opacity-90">Gửi liên hệ</button>
   </form>
 </section>
 

@@ -19,26 +19,26 @@
 
     <div>
       <label asp-for="FullName" class="block text-sm font-medium text-gray-700">Họ tên</label>
-      <input asp-for="FullName" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+      <input asp-for="FullName" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
       <span asp-validation-for="FullName" class="text-sm text-red-600"></span>
     </div>
 
     <div class="grid grid-cols-2 gap-4">
       <div>
         <label asp-for="Phone" class="block text-sm font-medium text-gray-700">Số điện thoại</label>
-        <input asp-for="Phone" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="Phone" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="Phone" class="text-sm text-red-600"></span>
       </div>
       <div>
         <label asp-for="Email" class="block text-sm font-medium text-gray-700">Email</label>
-        <input asp-for="Email" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="Email" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="Email" class="text-sm text-red-600"></span>
       </div>
     </div>
 
     <div>
       <label asp-for="Branch" class="block text-sm font-medium text-gray-700">Địa điểm</label>
-      <select asp-for="Branch" class="mt-1 w-full rounded border border-gray-300 px-3 py-2">
+      <select asp-for="Branch" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2">
         <option value="HoangCau">Cơ sở 1: 145 Hoàng Cầu, Q. Đống Đa, Hà Nội</option>
         <option value="QuangTrung">Cơ sở 2: 37 Quang Trung, Q. Hoàn Kiếm, Hà Nội</option>
       </select>
@@ -47,12 +47,12 @@
     <div class="grid grid-cols-2 gap-4">
       <div>
         <label asp-for="ReservationDate" class="block text-sm font-medium text-gray-700">Ngày</label>
-        <input asp-for="ReservationDate" type="date" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="ReservationDate" type="date" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="ReservationDate" class="text-sm text-red-600"></span>
       </div>
       <div>
         <label asp-for="ReservationTime" class="block text-sm font-medium text-gray-700">Giờ</label>
-        <input asp-for="ReservationTime" type="time" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="ReservationTime" type="time" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="ReservationTime" class="text-sm text-red-600"></span>
       </div>
     </div>
@@ -60,26 +60,26 @@
     <div class="grid grid-cols-2 gap-4">
       <div>
         <label asp-for="AdultCount" class="block text-sm font-medium text-gray-700">Người lớn</label>
-        <input asp-for="AdultCount" type="number" min="1" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="AdultCount" type="number" min="1" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="AdultCount" class="text-sm text-red-600"></span>
       </div>
       <div>
         <label asp-for="ChildCount" class="block text-sm font-medium text-gray-700">Trẻ em</label>
-        <input asp-for="ChildCount" type="number" min="0" class="mt-1 w-full rounded border border-gray-300 px-3 py-2" />
+        <input asp-for="ChildCount" type="number" min="0" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2" />
         <span asp-validation-for="ChildCount" class="text-sm text-red-600"></span>
       </div>
     </div>
 
     <div>
       <label asp-for="Note" class="block text-sm font-medium text-gray-700">Ghi chú</label>
-      <textarea asp-for="Note" rows="3" class="mt-1 w-full rounded border border-gray-300 px-3 py-2"></textarea>
+      <textarea asp-for="Note" rows="3" class="mt-1 w-full rounded-md border border-gray-300 px-4 py-2"></textarea>
     </div>
 
     <p class="text-sm text-gray-500">
       Quý khách vui lòng đến trước thời gian đặt 15 phút để nhà hàng phục vụ quý khách được tốt nhất. Cảm ơn quý khách!
     </p>
 
-    <button type="submit" class="rounded bg-brand-header px-6 py-3 text-white hover:opacity-90">Gửi yêu cầu đặt bàn</button>
+    <button type="submit" class="rounded-md bg-brand-header px-6 py-3 text-white hover:opacity-90">Gửi yêu cầu đặt bàn</button>
   </form>
 </section>
 
