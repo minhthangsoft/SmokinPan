@@ -5,8 +5,8 @@
 }
 
 <section class="mx-auto max-w-3xl px-4 py-16">
-  <h1 class="font-display text-3xl font-bold text-brand-heading">Về chúng tôi</h1>
-  <h2 class="mt-2 font-display text-xl text-brand-heading/80">Smokin'Pan - Món ngon trên chảo nóng</h2>
+  <h1 class="section-title-flourish-left font-title text-4xl md:text-5xl font-bold uppercase tracking-wide text-brand-heading">Về chúng tôi</h1>
+  <h2 class="mt-2 font-title text-2xl text-brand-heading/80">Smokin'Pan - Món ngon trên chảo nóng</h2>
 
   <p class="mt-6 text-gray-700">
     Smokin'Pan – nơi hội tụ hương vị bùng nổ trên từng chảo nóng! Với những món ăn được chế biến trực tiếp trên chảo gang nóng hổi và hấp dẫn.
@@ -19,12 +19,14 @@
     Nếu bạn là tín đồ của những món ăn nóng hổi, đầy hương vị, hãy ghé ngay Smokin'Pan để thưởng thức và trải nghiệm!
   </p>
 
-  <h2 class="mt-12 text-center font-display text-2xl font-semibold text-brand-heading">Không gian nhà hàng</h2>
-  <div class="mt-8 grid gap-4 sm:grid-cols-2">
+  <h2 class="section-title-flourish mt-12 text-center font-title text-3xl md:text-4xl font-semibold uppercase tracking-wide text-brand-heading">Không gian nhà hàng</h2>
+  <div class="mt-10 grid gap-6 sm:grid-cols-2">
     @foreach (var photo in Model.GalleryPhotos)
     {
       <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@photo.ImageUrl">
-        <img src="@photo.ImageUrl" alt="@photo.Alt" class="aspect-square w-full rounded object-cover" />
+        <div class="framed-photo aspect-[4/3]">
+          <img src="@photo.ImageUrl" alt="@photo.Alt" class="h-full w-full object-cover" />
+        </div>
       </div>
     }
   </div>

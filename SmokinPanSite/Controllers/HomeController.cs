@@ -17,7 +17,11 @@ public class HomeController : Controller
         {
             HeroSlides =
             [
-                new HeroSlide("/images/smokinpan/interior-grand-opening.jpg", "Smokin'Pan - không gian quán ngày khai trương"),
+                new HeroSlide("/images/smokinpan/hero-interior-01.jpg", "Không gian quán Smokin'Pan (1)"),
+                new HeroSlide("/images/smokinpan/hero-interior-02.jpg", "Không gian quán Smokin'Pan (2)"),
+                new HeroSlide("/images/smokinpan/hero-interior-03.jpg", "Không gian quán Smokin'Pan (3)"),
+                new HeroSlide("/images/smokinpan/hero-interior-04.jpg", "Không gian quán Smokin'Pan (4)"),
+                new HeroSlide("/images/smokinpan/hero-interior-05.jpg", "Không gian quán Smokin'Pan (5)"),
             ],
             AboutImages =
             [
@@ -31,11 +35,20 @@ public class HomeController : Controller
                 new DishHighlight("Cơm burger sinh đôi sốt teriyaki", "Hai miếng burger phô mai sốt teriyaki, ăn kèm cơm, kim chi và canh rong biển.", "/images/smokinpan/dish-com-burger-sinh-doi.jpg"),
                 new DishHighlight("Cơm bò thái lát & trứng", "Bò thái lát nóng hổi đậm đà, ăn kèm trứng, rau củ tươi và canh rong biển.", "/images/smokinpan/dish-com-bo-thai-lat-trung.jpg"),
             ],
-            // Chỉ có 1 đánh giá thật trên Facebook (khác Vị An có 8) — hiển thị dạng thẻ đơn, carousel.js tự bỏ qua autoplay/dot khi chỉ có 1 slide.
+            SpaceImages =
+            [
+                new CarouselImage("/images/smokinpan/interior-menu-board.jpg", "Khu vực gọi món - bảng thực đơn điện tử"),
+                new CarouselImage("/images/smokinpan/interior-full-room.jpg", "Không gian dùng bữa Smokin'Pan"),
+                new CarouselImage("/images/smokinpan/interior-wall-posters.jpg", "Góc trang trí món ăn trên tường quán"),
+            ],
+            // Chỉ có 1 đánh giá thật trên Facebook (đã xác nhận qua facebook.com/smokinpan/reviews, 2026-08-13) — hiển thị dạng thẻ đơn, carousel.js tự bỏ qua autoplay/dot khi chỉ có 1 slide.
             Testimonials =
             [
-                new Testimonial("Ngon, giá cả hợp lý, ra món nhanh", "Ngô Quang Huy", null, "/images/smokinpan/logo.jpg"),
-            ]
+                new Testimonial("Ngon, giá cả hợp lý, ra món nhanh", "Canh Ta", null, null),
+            ],
+            // Video khách quay tại quán (người dùng cung cấp) — thay cho mục "Truyền thông" vì chưa có báo/kênh chính thức nào nhắc đến.
+            ReviewVideoUrl = "/videos/review-customer.mp4",
+            ReviewVideoPosterUrl = "/images/smokinpan/review-customer-poster.jpg",
         };
 
         return View(model);

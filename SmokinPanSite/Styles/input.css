@@ -70,10 +70,20 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+2074, U+20AC, U+2122;
 }
 
+/* Font tiêu đề/menu: NT Akashii (đã mua license thương mại, 2026-08-13) — dùng cho menu điều hướng + các thẻ heading, KHÔNG áp dụng cho footer/nội dung. */
+@font-face {
+  font-family: "NT Akashii";
+  src: url("/fonts/NT-Akashii.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Design tokens thương hiệu Smokin'Pan (đã lấy màu thật từ logo qua sampling pixel). Last modified: 2026-08-13 */
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Anton", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "NT Akashii", "Anton", ui-sans-serif, system-ui, sans-serif;
 
   --color-brand-header: #0C0C0E;
   --color-brand-footer: #0C0C0E;
@@ -91,4 +101,109 @@
 }
 .carousel-slide.is-active {
   display: block;
+}
+
+/* Nền ảnh thật phủ màu kem + lớp noise hạt, ghép theo đúng kỹ thuật site gốc (ảnh phủ màu be + texture, lặp lại ở NHIỀU section chứ không chỉ 1 — "Về chúng tôi"/"Không gian nhà hàng"/"Cảm nhận khách hàng" trên site gốc đều dùng kiểu nền này, "Ẩm thực"/"Truyền thông" thì không). "Không gian nhà hàng" dùng ảnh thật của Smokin'Pan; "Về chúng tôi" dùng đúng ảnh nền custom-bg.jpg + noise-black.png của site đích (user đã tải sẵn, đặt trong wwwroot/images/smokinpan/). Last modified: 2026-08-13 */
+.section-space-bg,
+.section-about-bg {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+.section-space-bg {
+  background-image: linear-gradient(rgba(245, 220, 192, 0.88), rgba(245, 220, 192, 0.88)), url("/images/smokinpan/custom-bg.jpg");
+}
+.section-about-bg {
+  background-color: #fff2ee;
+  background-image: url("/images/smokinpan/custom-bg.jpg");
+}
+/* Lớp phủ kem mờ lên ảnh nền để chữ vẫn đọc rõ, đúng kỹ thuật site gốc (ảnh phủ màu be). */
+.section-about-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 242, 238, 0.86);
+}
+.section-space-bg::after,
+.section-about-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+  pointer-events: none;
+  background-image: url("/images/smokinpan/noise-black.png");
+  background-size: 500px;
+}
+.section-space-bg > *,
+.section-about-bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Khung ảnh trang trí góc cắt (viền đen + đường viền kem mảnh + góc vát chéo), đúng kiểu bo ảnh của site gốc — thay cho border-radius đơn giản. Last modified: 2026-08-13 */
+.framed-photo {
+  --corner-cut: 10%;
+  position: relative;
+  display: block;
+  padding: 14px;
+  background: #0c0c0e;
+  clip-path: polygon(
+    var(--corner-cut) 0%, calc(100% - var(--corner-cut)) 0%,
+    100% var(--corner-cut), 100% calc(100% - var(--corner-cut)),
+    calc(100% - var(--corner-cut)) 100%, var(--corner-cut) 100%,
+    0% calc(100% - var(--corner-cut)), 0% var(--corner-cut)
+  );
+}
+.framed-photo::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(245, 220, 192, 0.85);
+  clip-path: polygon(
+    var(--corner-cut) 0%, calc(100% - var(--corner-cut)) 0%,
+    100% var(--corner-cut), 100% calc(100% - var(--corner-cut)),
+    calc(100% - var(--corner-cut)) 100%, var(--corner-cut) 100%,
+    0% calc(100% - var(--corner-cut)), 0% var(--corner-cut)
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+.framed-photo > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  clip-path: polygon(
+    var(--corner-cut) 0%, calc(100% - var(--corner-cut)) 0%,
+    100% var(--corner-cut), 100% calc(100% - var(--corner-cut)),
+    calc(100% - var(--corner-cut)) 100%, var(--corner-cut) 100%,
+    0% calc(100% - var(--corner-cut)), 0% var(--corner-cut)
+  );
+}
+
+/* Nền kem nhạt cho section "Ẩm thực" — trang đích đặt section này trên nền body màu kem (#fff2ee); "Không gian"/"Cảm nhận khách hàng" dùng nền kem + texture (.section-space-bg). Last modified: 2026-08-13 */
+.section-dish-bg {
+  background-color: #fff2ee;
+}
+
+/* Trang trí "swoosh" dưới tiêu đề section, mô phỏng ảnh bottom-title.png của trang đích (tự vẽ bằng SVG màu thương hiệu, không tái sử dụng ảnh gốc). Variant -left dùng cho tiêu đề canh trái (mục "Về chúng tôi"). Last modified: 2026-08-13 */
+.section-title-flourish,
+.section-title-flourish-left {
+  position: relative;
+  padding-bottom: 1.4rem;
+}
+.section-title-flourish::after,
+.section-title-flourish-left::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 7rem;
+  height: 1.1rem;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%2024'%20fill='none'%3E%3Cpath%20d='M5%2015%20C%2022%207%2C%2038%207%2C%2050%2012%20C%2055%2014%2C%2060%2014%2C%2065%2012%20C%2077%207%2C%2093%207%2C%20115%2013'%20stroke='%23DB252C'%20stroke-width='4'%20stroke-linecap='round'%20fill='none'/%3E%3Cpath%20d='M107%207%20l%209%20-3%20l%20-3%209'%20stroke='%23DB252C'%20stroke-width='4'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.section-title-flourish::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.section-title-flourish-left::after {
+  left: 0;
 }

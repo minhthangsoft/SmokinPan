@@ -15,9 +15,10 @@
   <div class="carousel-dots absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 gap-2"></div>
 </section>
 
-<section class="mx-auto grid max-w-5xl gap-8 px-4 py-16 md:grid-cols-2 md:items-center">
-  <div>
-    <h2 class="font-display text-2xl font-semibold text-brand-heading">Về chúng tôi</h2>
+<section class="section-about-bg px-4 py-16">
+  <div class="mx-auto grid max-w-5xl gap-8 md:grid-cols-2 md:items-center">
+    <div>
+      <h2 class="section-title-flourish-left font-title text-4xl md:text-5xl font-semibold uppercase tracking-wide text-brand-heading">Về chúng tôi</h2>
     <p class="mt-4 text-gray-700">
       Smokin'Pan – nơi hội tụ hương vị bùng nổ trên từng chảo nóng! Với những món ăn được chế biến trực tiếp trên chảo gang nóng hổi và hấp dẫn.
     </p>
@@ -30,37 +31,83 @@
       @foreach (var img in Model.AboutImages)
       {
         <div class="carousel-slide">
-          <img src="@img.ImageUrl" alt="@img.Alt" class="aspect-video w-full object-cover" />
+          <img src="@img.ImageUrl" alt="@img.Alt" class="aspect-[4/3] w-full object-cover" />
         </div>
       }
     </div>
     <div class="carousel-dots absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2"></div>
+    </div>
   </div>
 </section>
 
-<section class="bg-gray-50 px-4 py-16">
-  <h2 class="text-center font-display text-2xl font-semibold text-brand-heading">Món đặc trưng</h2>
-  <div class="mx-auto mt-8 grid max-w-6xl grid-cols-2 gap-8 md:grid-cols-4">
-    @foreach (var dish in Model.Dishes)
+<section class="section-dish-bg px-4 py-16">
+  <h2 class="section-title-flourish text-center font-title text-4xl md:text-5xl font-semibold uppercase tracking-wide text-brand-heading">Ẩm thực</h2>
+  <div class="mx-auto mt-12 grid max-w-6xl grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-4">
+    @for (var i = 0; i < Model.Dishes.Count; i++)
     {
-      <article>
-        <img src="@dish.ImageUrl" alt="@dish.Name" class="aspect-square w-full rounded object-cover" />
-        <h3 class="mt-3 font-semibold text-brand-heading">@dish.Name</h3>
-        <p class="mt-1 text-sm text-gray-600">@dish.Description</p>
+      var dish = Model.Dishes[i];
+      var isReversed = i % 2 == 1;
+      <article class="flex flex-col items-center @(isReversed ? "flex-col-reverse" : "")">
+        <div class="framed-photo aspect-[1189/1699] w-[85%]">
+          <img src="@dish.ImageUrl" alt="@dish.Name" class="h-full w-full object-cover" />
+        </div>
+        <h3 class="mt-4 text-center font-title text-lg font-semibold uppercase tracking-wide text-brand-heading">@dish.Name</h3>
+        <p class="mt-2 text-center text-sm leading-relaxed text-gray-600">@dish.Description</p>
       </article>
     }
   </div>
 </section>
 
-<section class="mx-auto max-w-2xl px-4 py-16">
-  <h2 class="text-center font-display text-2xl font-semibold text-brand-heading">Cảm nhận khách hàng</h2>
-  @foreach (var t in Model.Testimonials)
-  {
-    <blockquote class="mt-8 rounded border border-gray-200 p-6 text-center">
-      <p class="text-gray-700">&ldquo;@t.Quote&rdquo;</p>
-      <footer class="mt-3 text-sm font-semibold text-brand-heading">
-        @t.CustomerName@(t.Role is null ? "" : $" — {t.Role}")
-      </footer>
-    </blockquote>
-  }
+<section class="section-space-bg px-4 py-16">
+  <h2 class="section-title-flourish text-center font-title text-4xl md:text-5xl font-semibold uppercase tracking-wide text-brand-heading">Không gian nhà hàng</h2>
+  <div class="mx-auto mt-12 grid max-w-4xl items-center gap-6 sm:grid-cols-3">
+    @for (var i = 0; i < Model.SpaceImages.Count; i++)
+    {
+      var img = Model.SpaceImages[i];
+      var isMiddle = i == 1;
+      <div class="framed-photo aspect-[3/4] @(isMiddle ? "w-full" : "mx-auto w-[90%]")">
+        <img src="@img.ImageUrl" alt="@img.Alt" class="h-full w-full object-cover" />
+      </div>
+    }
+  </div>
+  <div class="mt-10 text-center">
+    <a href="/album-anh" class="inline-block rounded-md border border-brand-heading px-6 py-2 text-sm font-semibold text-brand-heading hover:bg-brand-heading hover:text-white">Xem thêm</a>
+  </div>
+</section>
+
+@if (Model.ReviewVideoUrl is not null)
+{
+  <section class="mx-auto max-w-[900px] px-4 py-16">
+    <h2 class="section-title-flourish text-center font-title text-4xl md:text-5xl font-semibold uppercase tracking-wide text-brand-heading">Truyền thông</h2>
+    <p class="mt-4 text-center text-gray-700">Cùng xem một bạn khách ghé quán trải nghiệm và quay lại món ăn tại Smokin'Pan.</p>
+    <video class="mt-8 aspect-video w-full rounded-2xl object-cover shadow-lg" controls preload="none" poster="@Model.ReviewVideoPosterUrl">
+      <source src="@Model.ReviewVideoUrl" type="video/mp4" />
+    </video>
+  </section>
+}
+
+<section class="section-space-bg px-4 py-16">
+  <div class="mx-auto max-w-2xl">
+  <h2 class="section-title-flourish text-center font-title text-4xl md:text-5xl font-semibold uppercase tracking-wide text-brand-heading">Cảm nhận khách hàng</h2>
+  <div class="carousel relative mt-8" data-autoplay-ms="5500" data-dot-color="brand">
+    <div class="carousel-track">
+      @foreach (var t in Model.Testimonials)
+      {
+        <div class="carousel-slide">
+          <blockquote class="rounded border border-gray-200 p-6 text-center">
+            @if (t.AvatarUrl is not null)
+            {
+              <img src="@t.AvatarUrl" alt="@t.CustomerName" class="mx-auto h-16 w-16 rounded-full object-cover" />
+            }
+            <p class="mt-4 text-gray-700">&ldquo;@t.Quote&rdquo;</p>
+            <footer class="mt-3 text-sm font-semibold text-brand-heading">
+              @t.CustomerName@(t.Role is null ? "" : $" — {t.Role}")
+            </footer>
+          </blockquote>
+        </div>
+      }
+    </div>
+    <div class="carousel-dots mt-4 flex justify-center gap-2"></div>
+  </div>
+  </div>
 </section>
