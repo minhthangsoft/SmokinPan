@@ -11,8 +11,8 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 - ✅ Viết `docs/BUSINESS_REQUIREMENTS.md`
 - ✅ Viết `docs/CODING_CONVENTIONS.md`
 - ✅ Viết `docs/PLAN.md` (file này)
-- ⬜ Viết `CLAUDE.md` ở gốc dự án
-- ⬜ `git init` + commit lần đầu
+- ✅ Viết `CLAUDE.md` ở gốc dự án
+- ✅ `git init` + commit lần đầu
 - ⬜ Lập kế hoạch triển khai chi tiết (writing-plans skill)
 
 ## Giai đoạn 1 — Khảo sát site gốc (Reconnaissance)
