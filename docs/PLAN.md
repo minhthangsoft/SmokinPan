@@ -19,13 +19,15 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 
 - ✅ Khảo sát cấu trúc điều hướng (6 trang + link Bảo mật thông tin ở footer)
 - ✅ Lấy nội dung text thật của cả 7 trang (Trang chủ, Giới thiệu, Thực đơn, Đặt bàn, Album ảnh, Liên hệ, Bảo mật thông tin)
-- ⬜ Screenshot full-page desktop (1440px) + mobile (390px) từng trang
-- ⬜ Trích xuất font (Google Fonts / self-hosted) qua computed style
-- ⬜ Trích xuất bảng màu (colors) qua computed style
-- ⬜ Trích xuất favicon/meta/OG image
-- ⬜ Sweep hành vi: scroll (header đổi khi scroll?), hover, click (carousel, lightbox, tabs), responsive breakpoint
-- ⬜ Liệt kê toàn bộ ảnh/asset (bao gồm ảnh lớp overlay nếu có) cần tải về
-- ⬜ Ghi lại `docs/research/BEHAVIORS.md` (hành vi/animation)
+- ✅ ~~Screenshot full-page desktop (1440px) + mobile (390px) từng trang~~ — **không làm được**: công cụ browser hiện có không có chức năng lưu screenshot thành file `.png` (chỉ xem trực tiếp). Đã quyết định (2026-08-13): bỏ qua PNG, so sánh trực quan trực tiếp bằng browser song song ở Giai đoạn 5 thay vì diff ảnh tĩnh.
+- ✅ Trích xuất font (self-hosted trực tiếp bởi site, KHÔNG phải Google Fonts) qua computed style — 2 font gốc (SF Pro Display của Apple, iCielBC Downtown trả phí) có giấy phép không cho phép re-host, đã thay bằng font miễn phí tương tự (Inter, Be Vietnam Pro) — xem `docs/research/design-tokens.json`
+- ✅ Trích xuất bảng màu (colors) qua computed style
+- ✅ Trích xuất favicon/meta/OG image
+- ✅ Sweep hành vi: scroll (header không đổi khi scroll), hover, click (carousel, lightbox), responsive breakpoint (nav collapse tại 992px, dish grid tại 768px — xem ghi chú "Known gap" trong BEHAVIORS.md về việc chưa resize được viewport thật xuống 390px)
+- ✅ Liệt kê toàn bộ ảnh/asset cần tải về + đã tải thật (39 file ảnh + favicon + logo vào `SmokinPanSite/wwwroot/images/`)
+- ✅ Ghi lại `docs/research/BEHAVIORS.md` (hành vi/animation)
+- **Phát hiện cần người dùng quyết định:** `/thuc-don/` trên site thật hiện có thực đơn đầy đủ (nhiều danh mục + giá), không còn là trang chỉ có tiêu đề như giả định ban đầu trong `CLAUDE.md`. Chưa tự ý mở rộng phạm vi — xem `docs/research/BEHAVIORS.md` mục "Thực đơn".
+- **Phát hiện:** `/lien-he/` trên site thật không có form liên hệ (chỉ có thông tin + bản đồ) — form liên hệ trong dự án này là tính năng chủ động thêm vào (đã chốt phạm vi từ trước), không phải sao chép từ site gốc.
 
 ## Giai đoạn 2 — Nền tảng dự án (Foundation)
 

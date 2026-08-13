@@ -1,0 +1,52 @@
+{
+  "colors": {
+    "headerBg": "rgb(110, 69, 59)",
+    "headerBgHex": "#6E453B",
+    "footerBg": "rgb(100, 71, 63)",
+    "footerBgHex": "#64473F",
+    "bodyText": "rgb(33, 37, 41)",
+    "bodyTextHex": "#212529",
+    "bodyBg": "rgb(255, 255, 255)",
+    "headingColor": "rgb(110, 69, 59)",
+    "headingColorHex": "#6E453B",
+    "navLinkColor": "rgb(255, 255, 255)",
+    "primaryButtonBg": "rgb(110, 69, 59)",
+    "primaryButtonBgHex": "#6E453B",
+    "primaryButtonColor": "rgb(255, 255, 255)",
+    "primaryButtonBorderRadius": "6px",
+    "footerText": "rgb(255, 255, 255)"
+  },
+  "fonts": {
+    "note": "Original site uses 2 commercially-licensed fonts we cannot legally re-host: SFProDisplay (Apple, platform-restricted license) and iCielBC Downtown (paid font from iCiel foundry). Per user decision (2026-08-12), both are substituted with free, visually-similar, self-hostable Google Fonts instead.",
+    "originalDisplayFont": "iCielBC Downtown (weight 500) — used for nav links (24px) AND section headings/h1 (32px), e.g. 'Vị An – Cơm ngon tròn vị'. This is the brand/display font, more prominent than first assumed.",
+    "originalBodyFont": "SFProDisplay (weights 500, 800, 900, 500-italic) — used for body text and secondary emphasis",
+    "substituteDisplayFont": "Be Vietnam Pro — used for nav AND headings/h1 (replaces iCielBC Downtown's role)",
+    "substituteDisplayWeight": 500,
+    "substituteBodyFont": "Inter",
+    "substituteBodyWeights": [500, 800, 900],
+    "reason": "Both original fonts carry licensing restrictions (Apple platform-only license; iCiel commercial per-domain license) that don't transfer to this new site. Inter is the standard free substitute for SF Pro Display; Be Vietnam Pro has strong Vietnamese diacritic support similar to the original nav font's role.",
+    "license": "Both substitute fonts are SIL Open Font License (free for any use, including commercial web embedding) — downloaded directly from Google Fonts (fonts.gstatic.com).",
+    "localFiles": {
+      "note": "Inter is served by Google Fonts as a variable font — one file covers the whole weight axis (confirmed: requesting weights 500/800/900 all returned the identical file URL), so only one file per subset/style is needed, not one per weight.",
+      "inter": {
+        "normal": {
+          "vietnamese": "SmokinPanSite/wwwroot/fonts/inter-variable-vietnamese.woff2",
+          "latin": "SmokinPanSite/wwwroot/fonts/inter-variable-latin.woff2",
+          "weightRange": "500 900"
+        },
+        "italic": {
+          "vietnamese": "SmokinPanSite/wwwroot/fonts/inter-variable-italic-vietnamese.woff2",
+          "latin": "SmokinPanSite/wwwroot/fonts/inter-variable-italic-latin.woff2",
+          "weightRange": "500 900"
+        }
+      },
+      "beVietnamPro": {
+        "normal": {
+          "vietnamese": "SmokinPanSite/wwwroot/fonts/be-vietnam-pro-500-vietnamese.woff2",
+          "latin": "SmokinPanSite/wwwroot/fonts/be-vietnam-pro-500-latin.woff2",
+          "weight": 500
+        }
+      }
+    }
+  }
+}
