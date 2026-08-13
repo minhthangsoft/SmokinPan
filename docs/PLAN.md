@@ -71,3 +71,23 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
   3. **Khung viền trang trí góc cắt bị crop mất:** các ảnh món ăn và ảnh không gian nhà hàng trên site gốc có khung viền trang trí (cut-corner bracket) **in sẵn trong file ảnh** (không phải CSS) — bản clone dùng `aspect-square object-cover` crop mất phần khung. Đã sửa dùng đúng tỷ lệ khung ảnh gốc (`aspect-[1189/1699]` cho món ăn, `aspect-[3/4]` cho không gian) + `object-contain` để giữ nguyên khung.
   4. **Testimonial thiếu avatar khách hàng:** site gốc hiển thị ảnh avatar tròn 100x100px cho mỗi trong 8 đánh giá — bản clone chỉ có text. Đã thêm `Testimonial.AvatarUrl`, wire 8 ảnh avatar đã tải sẵn từ Giai đoạn 1.
 - **Sai lệch nhỏ chưa sửa (ghi nhận, không chặn release):** section "Không gian nhà hàng" trên site gốc có nền màu be/texture trang trí, bản clone đang nền trắng đơn giản; site gốc có nút "Xem thêm" dưới "Không gian nhà hàng" (clone không có, nhưng Album ảnh đã đóng vai trò tương đương).
+
+## Giai đoạn 6 — Rebrand sang Smokin'Pan (thương hiệu thật của người dùng)
+
+Bối cảnh: sau khi hoàn thiện bản clone kỹ thuật Vị An, người dùng xác nhận đây là nhà hàng thật của họ (Facebook: facebook.com/smokinpan) và quyết định (2026-08-13) thay toàn bộ nội dung Vị An bằng nội dung Smokin'Pan thật, giữ nguyên kiến trúc/component kỹ thuật đã xây (carousel, lightbox, form, admin).
+
+- ✅ Cập nhật `CLAUDE.md` + viết lại `docs/BUSINESS_REQUIREMENTS.md` theo thông tin Smokin'Pan thật (địa chỉ B2-R3-22 Vincom Mega Mall Royal City, hotline 096 454 52 58, giờ mở 8h30-21h00, 1 cơ sở duy nhất)
+- ✅ Thay logo, favicon, `_Header`/`_Footer`/`_Layout` (title, brand name, mạng xã hội)
+- ✅ Thêm font Anton (self-hosted, giấy phép OFL) cho `--font-display`, màu thương hiệu trích xuất từ logo (`--color-brand-heading`, `--color-brand-cream`)
+- ✅ Trang chủ: nội dung "Về chúng tôi" từ Facebook chính chủ, 4 món đặc trưng có ảnh thật, bỏ section "Không gian nhà hàng"/"Truyền thông" (không có nội dung thật tương ứng), rút gọn "Cảm nhận khách hàng" còn 1 đánh giá thật
+- ✅ Giới thiệu: thay toàn bộ text triết lý thương hiệu, gallery rút từ 7 ảnh xuống 2 ảnh không gian thật (quán mới khai trương, 1 cơ sở)
+- ✅ Album ảnh: rút từ 8 nhóm/2 cơ sở xuống 2 ảnh không gian thật
+- ✅ Đặt bàn: bỏ dropdown chọn cơ sở (chỉ có 1 địa điểm) — xoá `Branch` khỏi model/DB (migration `RemoveBookingBranch`), cập nhật admin bookings list
+- ✅ Thực đơn: xây lại theo quyết định đã chốt (2026-08-13) — chỉ hiển thị 4 món có ảnh thật, không bịa giá/danh mục (khác quyết định cũ ở Giai đoạn 1 vốn dành cho Vị An)
+- ✅ Liên hệ: thay thông tin liên hệ hiển thị bằng dữ liệu Smokin'Pan thật
+- ✅ Bảo mật thông tin: thay tên thương hiệu "Vị An" → "Smokin'Pan" trong toàn bộ nội dung (giữ nguyên cấu trúc 6 mục)
+- ✅ Sửa tiêu đề trang admin login còn sót "Admin Vị An" → "Admin Smokin'Pan" (phát hiện khi QA thủ công)
+- ✅ `dotnet build` + `npm run build:css` pass, không lỗi
+- ✅ QA thủ công qua dev server: kiểm tra text nội dung cả 7 trang public + `/admin/login` đúng thương hiệu Smokin'Pan, không còn sót "Vị An"/"nhahangvian"/"Quang Trung"/"Hoàng Cầu"; form Đặt bàn xác nhận không còn field chọn cơ sở
+- ⬜ Cân nhắc dọn `@font-face` Be Vietnam Pro không dùng nữa trong `Styles/input.css` (không chặn release)
+- ⬜ Xem xét 3 file video đã tải về `D:\Claude AI\Image` (chưa quyết định có dùng hay không)

@@ -1,71 +1,59 @@
-# Nghiệp vụ website — Nhà hàng Vị An (clone nhahangvian.com)
+# Nghiệp vụ website — Smokin'Pan (Món ngon trên chảo nóng)
 
 Tài liệu này mô tả nghiệp vụ thực tế của từng trang/chức năng. Cập nhật file này khi nghiệp vụ thay đổi — đây là nguồn sự thật (source of truth) về "website phải làm gì", tách biệt với `PLAN.md` (theo dõi tiến độ) và `CODING_CONVENTIONS.md` (quy ước code).
 
+**Lịch sử:** Website ban đầu dựng bằng cách clone kỹ thuật nhahangvian.com (Vị An) làm khung mẫu (2026-08-12). Ngày 2026-08-13, đổi toàn bộ nội dung/thương hiệu sang **Smokin'Pan** — nhà hàng thật của người dùng, dữ liệu lấy từ trang Facebook chính chủ https://www.facebook.com/smokinpan (đã xác nhận quyền quản trị) + xác nhận trực tiếp từ người dùng.
+
 ## Thông tin nhà hàng (dùng chung mọi trang — Header/Footer)
 
-- Tên: Vị An – Cơm ngon tròn vị
-- Cơ sở 1: 145 Hoàng Cầu, Q. Đống Đa, Hà Nội — Hotline: 0904 816 145
-- Cơ sở 2: 37 Quang Trung, Q. Hoàn Kiếm, Hà Nội — Hotline: 0867 100 337
-- Email: nhahangvian@gmail.com
-- Giờ mở cửa: Sáng 10h–14h, Chiều 18h–22h, tất cả các ngày trong tuần
-- Có chỗ để xe ô tô tại nhà hàng
-- Mạng xã hội: Facebook (facebook.com/nhahangvian), TikTok (@nhahangvian)
+- Tên: Smokin'Pan - Món ngon trên chảo nóng
+- Địa chỉ: B2-R3-22, Vincom Mega Mall Royal City, Thanh Xuân, Hà Nội (**1 cơ sở duy nhất** — khác Vị An có 2 cơ sở, ảnh hưởng tới trang Đặt bàn/Album ảnh, xem bên dưới)
+- Hotline: 096 454 52 58
+- Giờ mở cửa: 8h30 – 21h00, tất cả các ngày trong tuần
+- Mạng xã hội: Facebook (facebook.com/smokinpan)
+- Slogan/mô tả: "Smokin'Pan – nơi hội tụ hương vị bùng nổ trên từng chảo nóng! Với những món ăn được chế biến trực tiếp trên chảo gang nóng hổi và hấp dẫn."
 
 ## Trang chủ (`/`)
 
-- Hero carousel 3 slide (ảnh + có thể có text overlay)
-- Section "Về chúng tôi": giới thiệu ngắn + triết lý nhà hàng
-- Section "Ẩm thực": lưới 4 món ăn đặc trưng (Gà nướng thảo mộc, Cá quả nướng riềng mẻ, Nem rán, Gỏi cuốn tôm) — mỗi món có ảnh + mô tả ngắn
-- Section "Không gian nhà hàng": carousel ảnh không gian quán
-- Section "Truyền thông": nhắc tới các bài review (VD: Hanoi Food Review)
-- Section "Cảm nhận khách hàng": carousel 8 đánh giá thật từ khách (tên, nghề nghiệp, nội dung)
+- Hero: ảnh không gian quán thật (khai trương) + tên/slogan quán
+- Section "Về chúng tôi": mô tả thương hiệu thật lấy từ bài đăng Facebook chính chủ (12/3/2025)
+- Section "Món đặc trưng": lưới 4 món ăn có ảnh thật — Spaghetti sốt bò băm, Gà kim chi phô mai, Cơm burger sinh đôi sốt teriyaki, Cơm bò thái lát & trứng (mỗi món có ảnh + tên, **không có giá** — xem ghi chú trang Thực đơn)
+- Section "Không gian quán": ảnh/carousel không gian thật (quán mới khai trương, 1 cơ sở)
+- Section "Cảm nhận khách hàng": **chỉ có 1 đánh giá thật** (khác Vị An có 8) — hiển thị dạng thẻ đơn, không cần carousel
 
 ## Trang Giới thiệu (`/gioi-thieu`)
 
-- Banner "VỀ CHÚNG TÔI"
-- Các đoạn văn giới thiệu triết lý, không gian, nguyên liệu
-- Đoạn giải nghĩa tên thương hiệu: "Vị" (hương vị) + "An" (bình an, an yên)
-- Gallery ảnh nhà hàng — **click ảnh để phóng to (lightbox)**
+- Nội dung thương hiệu thật (bài đăng Facebook 12/3/2025): concept "món ăn chế biến và phục vụ ngay trên chảo nóng", phong cách hiện đại kết hợp tinh tế từng món ăn
+- Gallery ảnh không gian quán thật — click ảnh để phóng to (lightbox, tái sử dụng component đã có)
 
 ## Trang Thực đơn (`/thuc-don`)
 
-- **Cập nhật 2026-08-13:** site gốc đã có thực đơn đầy đủ (khác với thực trạng "stub" khảo sát ngày 2026-08-12) — quyết định mở rộng scope để khớp site gốc.
-- **Nghiệp vụ thật của site gốc:** thực đơn được trình bày dưới dạng **8 ảnh trang thực đơn đã scan/thiết kế sẵn** (không phải bảng giá dạng text/HTML) — clone hiển thị lại đúng 8 ảnh này theo dạng lưới ảnh (2 cột), không dựng bảng giá bằng text.
-- Site gốc dùng nền tảng có giỏ hàng (WooCommerce) nhưng không có sản phẩm nào hiển thị dạng sản phẩm thật → clone chỉ giữ UI icon giỏ hàng ở header (rỗng), **không xây dựng logic e-commerce/checkout thật**.
+- **Quyết định 2026-08-13:** chỉ có 4 món ăn có ảnh rõ ràng từ Facebook (Spaghetti sốt bò băm, Gà kim chi phô mai, Cơm burger sinh đôi sốt teriyaki, Cơm bò thái lát & trứng) — có quan sát được bảng menu điện tử (TV) tại quán với nhiều danh mục hơn (Burger gà, Bò beefsteak, Cá hồi thơm lừng, Gà với thịt heo, Cơm chay, Gỏi thêm, Nước uống...) nhưng ảnh chụp xa/nhỏ, không đọc được giá chính xác — **không tự bịa giá**.
+- Hiển thị dạng lưới ảnh 4 món đã có, không giá. Có thể bổ sung đầy đủ menu sau khi người dùng cung cấp dữ liệu giá.
 
 ## Trang Đặt bàn (`/dat-ban`)
 
-- Form gồm: Thời gian đặt bàn (ngày + giờ), Địa điểm (chọn 1 trong 2 cơ sở), Số người lớn, Số trẻ em, Thông tin người đặt (họ tên, SĐT, email), Ghi chú.
-- **Quy tắc:** Họ tên, SĐT, email, ngày/giờ, địa điểm là bắt buộc. Ghi chú không bắt buộc.
+- Form gồm: Thời gian đặt bàn (ngày + giờ), Số người lớn, Số trẻ em, Thông tin người đặt (họ tên, SĐT, email), Ghi chú.
+- **Đã bỏ trường "chọn cơ sở"** (Smokin'Pan chỉ có 1 địa điểm, khác Vị An 2 cơ sở) — form gửi thẳng tới địa chỉ duy nhất.
+- **Quy tắc:** Họ tên, SĐT, email, ngày/giờ là bắt buộc. Ghi chú không bắt buộc.
 - Submit hợp lệ → lưu vào bảng `BookingRequest` → hiển thị thông báo thành công, **không gửi email**.
 - Submit lỗi → hiển thị lỗi inline dưới từng field, giữ nguyên dữ liệu đã nhập.
-- Text nhắc nhở hiển thị trên form: "Quý khách vui lòng đến trước thời gian đặt 15 phút để nhà hàng phục vụ quý khách được tốt nhất."
 
 ## Trang Album ảnh (`/album-anh`)
 
-- 8 nhóm ảnh, chia theo 2 cơ sở × 4 khu vực mỗi cơ sở:
-  - Cơ sở 37 Quang Trung: Tổng quan, Tầng 1, Tầng 2, Phòng VIP
-  - Cơ sở 145 Hoàng Cầu: Tổng quan, Tầng 1, Tầng 2, Phòng VIP
+- **Đã đổi cấu trúc** so với bản Vị An (8 nhóm ảnh theo 2 cơ sở × 4 khu vực) — Smokin'Pan chỉ có 1 cơ sở, mới khai trương, hiện có 2 ảnh không gian thật (ảnh khai trương với biển hiệu, ảnh khu vực có bảng menu điện tử). Hiển thị dạng lưới ảnh đơn giản, không chia nhóm theo cơ sở.
 - Click ảnh để phóng to (lightbox, dùng chung component với trang Giới thiệu)
 
 ## Trang Liên hệ (`/lien-he`)
 
-- Hiển thị lại thông tin nhà hàng (2 cơ sở, hotline, email, website)
+- Hiển thị lại thông tin nhà hàng (địa chỉ, hotline, giờ mở cửa)
 - Form liên hệ: họ tên, SĐT, email, nội dung tin nhắn (bắt buộc)
 - Submit hợp lệ → lưu vào bảng `ContactMessage` → thông báo thành công, **không gửi email**
 
 ## Trang Bảo mật thông tin (`/bao-mat-thong-tin`)
 
 - Trang tĩnh, chỉ link từ Footer (không có trong menu chính)
-- Nội dung thật (lấy từ site gốc 2026-08-12), gồm mở đầu + 6 mục hỏi-đáp:
-  1. Những thông tin cá nhân nào được thu thập? — tên, email khi đăng ký nhận bản tin
-  2. Khi nào thông tin được thu thập? — khi đăng ký thành viên/bản tin
-  3. Thông tin được lưu trong bao lâu? — đến khi người dùng yêu cầu hủy
-  4. Thông tin của bạn được dùng làm gì? — nâng cao chất lượng bài viết; gửi email khuyến mại định kỳ
-  5. Bảo vệ thông tin khách truy cập — dùng chứng chỉ SSL
-  6. Các bên thứ ba — không bán/trao đổi/chuyển giao thông tin cho bên thứ ba
-- Nội dung đầy đủ (verbatim) đặt trong View `Views/Privacy/Index.cshtml`, không cần bảng DB riêng (trang tĩnh).
+- Nội dung giữ nguyên cấu trúc 6 mục hỏi-đáp đã dựng trước đó (nội dung chính sách chung, không đặc thù theo tên thương hiệu) — chỉ đổi tên thương hiệu nhắc tới trong bài (nếu có) từ "Vị An" sang "Smokin'Pan".
 
 ## Khu vực Admin (`/admin/*`)
 
@@ -83,4 +71,5 @@ Tài liệu này mô tả nghiệp vụ thực tế của từng trang/chức n�
 - Không có bản tiếng Anh (nút "EN" chỉ hiển thị, không có nội dung tiếng Anh thật).
 - Không có chức năng tìm kiếm thật.
 - Không có nhiều tài khoản admin / phân quyền.
-- Không có CMS để chỉnh sửa nội dung trang qua giao diện admin (nội dung tĩnh trong code/view, giống hệt bản gốc).
+- Không có CMS để chỉnh sửa nội dung trang qua giao diện admin (nội dung tĩnh trong code/view).
+- Không tự bịa giá món ăn khi chưa có dữ liệu giá chính xác.

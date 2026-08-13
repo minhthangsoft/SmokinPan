@@ -17,9 +17,6 @@ public class BookingFormViewModel
     [EmailAddress(ErrorMessage = "Email không hợp lệ")]
     public string Email { get; set; } = string.Empty;
 
-    [Required(ErrorMessage = "Vui lòng chọn cơ sở")]
-    public Branch Branch { get; set; }
-
     [Required(ErrorMessage = "Vui lòng chọn ngày đặt bàn")]
     public DateOnly ReservationDate { get; set; }
 

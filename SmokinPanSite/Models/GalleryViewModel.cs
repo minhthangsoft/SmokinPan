@@ -1,6 +1,6 @@
 namespace SmokinPanSite.Models;
 
-public record GalleryImageGroup(string Title, string ImageSlug);
+public record GalleryImageGroup(string Title, string ImageUrl);
 
 public class GalleryViewModel
 {

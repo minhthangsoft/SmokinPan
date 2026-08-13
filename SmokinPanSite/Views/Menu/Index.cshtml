@@ -1,4 +1,4 @@
-@model IEnumerable<string>
+@model IEnumerable<DishHighlight>
 
 @{
     ViewData["Title"] = "Thực đơn";
@@ -6,10 +6,17 @@
 
 <section class="mx-auto max-w-5xl px-4 py-16">
   <h1 class="text-center font-display text-3xl font-bold text-brand-heading">Thực đơn</h1>
-  <div class="mt-8 grid gap-6 sm:grid-cols-2">
-    @foreach (var pageNum in Model)
+  <p class="mx-auto mt-2 max-w-2xl text-center text-gray-700">
+    Một số món đặc trưng tại Smokin'Pan. Quán đang cập nhật thêm ảnh cho các món khác trong thực đơn.
+  </p>
+  <div class="mt-8 grid gap-8 sm:grid-cols-2">
+    @foreach (var dish in Model)
     {
-      <img src="/images/menu/page-@(pageNum).jpg" alt="Thực đơn trang @pageNum" class="w-full rounded shadow bg-gray-200" />
+      <article>
+        <img src="@dish.ImageUrl" alt="@dish.Name" class="aspect-square w-full rounded object-cover" />
+        <h3 class="mt-3 font-semibold text-brand-heading">@dish.Name</h3>
+        <p class="mt-1 text-sm text-gray-600">@dish.Description</p>
+      </article>
     }
   </div>
 </section>

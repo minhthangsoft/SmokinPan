@@ -6,62 +6,26 @@
 
 <section class="mx-auto max-w-3xl px-4 py-16">
   <h1 class="font-display text-3xl font-bold text-brand-heading">Về chúng tôi</h1>
-  <h2 class="mt-2 font-display text-xl text-brand-heading/80">Nhà hàng Vị An</h2>
+  <h2 class="mt-2 font-display text-xl text-brand-heading/80">Smokin'Pan - Món ngon trên chảo nóng</h2>
 
   <p class="mt-6 text-gray-700">
-    Tại Vị An, triết lý của chúng tôi rất đơn giản: chia sẻ hương vị và văn hóa thưởng thức cơm Việt tới tất cả mọi người.
-    Chúng tôi làm điều này bằng việc sử dụng nguồn nguyên liệu tươi sạch nhất, và chế biến chúng qua đôi tay của những người đầu bếp tận tâm.
+    Smokin'Pan – nơi hội tụ hương vị bùng nổ trên từng chảo nóng! Với những món ăn được chế biến trực tiếp trên chảo gang nóng hổi và hấp dẫn.
   </p>
   <p class="mt-4 text-gray-700">
-    Không gian tại nhà hàng cơm Vị An được lấy cảm hứng từ những giá trị truyền thống của Việt Nam kết hợp với những thứ hiện đại
-    để tạo nên một cảm giác xưa cũ kết hợp cùng những thứ mới mẻ. Với chủ đạo là gỗ và cây, những thứ gắn liền nhất với thiên nhiên
-    sẽ khiến trải nghiệm dùng bữa thực sự khác biệt!
+    Điểm đặc biệt làm nên thương hiệu Smokin'Pan chính là những món ăn được chế biến và phục vụ ngay trên chảo nóng. Với concept độc đáo,
+    Smokin'Pan mang đến một trải nghiệm ẩm thực mới lạ, kết hợp giữa phong cách hiện đại và sự tinh tế trong từng món ăn.
   </p>
-
-  <div class="mt-8 rounded bg-brand-header/5 p-6">
-    <p class="text-gray-700"><strong>Vị</strong> trong từ hương vị.</p>
-    <p class="mt-2 text-gray-700"><strong>An</strong> trong từ Hán Việt có nghĩa là bình an, an yên, bình thản.</p>
-    <p class="mt-2 text-gray-700">
-      Vị An – chính là ý nghĩa muốn đem đến hương vị an yên, những an lành đến với mọi thực khách khi ghé thăm tại nhà hàng.
-    </p>
-  </div>
-
-  <p class="mt-6 text-gray-700">
-    Nỗ lực của Vị An là mang đến cho mọi thực khách những cảm nhận về văn hóa Việt thông qua ẩm thực của những bữa cơm nhà quen thuộc
-    và không gian đặc biệt nơi đây. Chúc Quý khách ngon miệng và mong rằng Vị An sẽ là điểm đến quen thuộc của bạn trong thời gian tới.
-    Xin cảm ơn!
+  <p class="mt-4 text-gray-700">
+    Nếu bạn là tín đồ của những món ăn nóng hổi, đầy hương vị, hãy ghé ngay Smokin'Pan để thưởng thức và trải nghiệm!
   </p>
 
   <h2 class="mt-12 text-center font-display text-2xl font-semibold text-brand-heading">Không gian nhà hàng</h2>
-  <div class="mt-8 grid gap-4 lg:grid-cols-3">
-    <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[0].ImageUrl">
-      <img src="@Model.GalleryPhotos[0].ImageUrl" alt="@Model.GalleryPhotos[0].Alt" class="h-full w-full rounded object-cover" />
-    </div>
-    <div class="grid grid-rows-2 gap-4">
-      <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[1].ImageUrl">
-        <img src="@Model.GalleryPhotos[1].ImageUrl" alt="@Model.GalleryPhotos[1].Alt" class="h-full w-full rounded object-cover" />
+  <div class="mt-8 grid gap-4 sm:grid-cols-2">
+    @foreach (var photo in Model.GalleryPhotos)
+    {
+      <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@photo.ImageUrl">
+        <img src="@photo.ImageUrl" alt="@photo.Alt" class="aspect-square w-full rounded object-cover" />
       </div>
-      <div class="grid grid-cols-2 gap-4">
-        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[2].ImageUrl">
-          <img src="@Model.GalleryPhotos[2].ImageUrl" alt="@Model.GalleryPhotos[2].Alt" class="h-full w-full rounded object-cover" />
-        </div>
-        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[3].ImageUrl">
-          <img src="@Model.GalleryPhotos[3].ImageUrl" alt="@Model.GalleryPhotos[3].Alt" class="h-full w-full rounded object-cover" />
-        </div>
-      </div>
-    </div>
-    <div class="grid grid-rows-2 gap-4">
-      <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[4].ImageUrl">
-        <img src="@Model.GalleryPhotos[4].ImageUrl" alt="@Model.GalleryPhotos[4].Alt" class="h-full w-full rounded object-cover" />
-      </div>
-      <div class="grid grid-cols-2 gap-4">
-        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[5].ImageUrl">
-          <img src="@Model.GalleryPhotos[5].ImageUrl" alt="@Model.GalleryPhotos[5].Alt" class="h-full w-full rounded object-cover" />
-        </div>
-        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[6].ImageUrl">
-          <img src="@Model.GalleryPhotos[6].ImageUrl" alt="@Model.GalleryPhotos[6].Alt" class="h-full w-full rounded object-cover" />
-        </div>
-      </div>
-    </div>
+    }
   </div>
 </section>

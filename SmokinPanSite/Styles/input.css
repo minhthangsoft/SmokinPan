@@ -52,15 +52,34 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+2074, U+20AC, U+2122;
 }
 
-/* Design tokens trích xuất từ site gốc (docs/research/design-tokens.json). Last modified: 2026-08-13 */
+/* Display font: Anton (font Google Fonts miễn phí, kiểu chữ đậm/khối gần giống logo Smokin'Pan) dùng cho nav + heading. Last modified: 2026-08-13 */
+@font-face {
+  font-family: "Anton";
+  src: url("/fonts/anton-400-vietnamese.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: "Anton";
+  src: url("/fonts/anton-400-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+2074, U+20AC, U+2122;
+}
+
+/* Design tokens thương hiệu Smokin'Pan (đã lấy màu thật từ logo qua sampling pixel). Last modified: 2026-08-13 */
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", ui-sans-serif, system-ui, sans-serif;
 
-  --color-brand-header: #6E453B;
-  --color-brand-footer: #64473F;
-  --color-brand-heading: #6E453B;
+  --color-brand-header: #0C0C0E;
+  --color-brand-footer: #0C0C0E;
+  --color-brand-heading: #DB252C;
   --color-brand-body: #212529;
+  --color-brand-cream: #F5DCC0;
 
   /* Override breakpoint lg mặc định (1024px) để khớp Bootstrap navbar-expand-lg (992px) của site gốc. Last modified: 2026-08-13 */
   --breakpoint-lg: 62rem;

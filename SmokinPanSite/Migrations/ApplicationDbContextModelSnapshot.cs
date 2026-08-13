@@ -33,9 +33,6 @@ namespace SmokinPanSite.Migrations
                     b.Property<int>("AdultCount")
                         .HasColumnType("int");
 
-                    b.Property<int>("Branch")
-                        .HasColumnType("int");
-
                     b.Property<int>("ChildCount")
                         .HasColumnType("int");
 

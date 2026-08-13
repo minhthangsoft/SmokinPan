@@ -12,7 +12,6 @@ public class HomeViewModel
 {
     public IReadOnlyList<HeroSlide> HeroSlides { get; init; } = [];
     public IReadOnlyList<CarouselImage> AboutImages { get; init; } = [];
-    public IReadOnlyList<CarouselImage> SpaceImages { get; init; } = [];
     public IReadOnlyList<DishHighlight> Dishes { get; init; } = [];
     public IReadOnlyList<Testimonial> Testimonials { get; init; } = [];
 }

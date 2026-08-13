@@ -3,7 +3,7 @@ using SmokinPanSite.Models;
 
 namespace SmokinPanSite.Controllers;
 
-// Trang Giới thiệu: triết lý thương hiệu, giải nghĩa tên "Vị An", gallery ảnh không gian.
+// Trang Giới thiệu: triết lý thương hiệu Smokin'Pan (lấy từ Facebook chính chủ), gallery ảnh không gian.
 // Last modified: 2026-08-13
 public class AboutController : Controller
 {
@@ -12,16 +12,11 @@ public class AboutController : Controller
     {
         var model = new AboutViewModel
         {
-            // Thứ tự khớp layout masonry bất đối xứng: [0]=ảnh lớn bên trái, [1..3]=cột giữa, [4..6]=cột phải.
+            // Chỉ có 2 ảnh không gian thật (quán mới khai trương, 1 cơ sở) — khác Vị An có 7 ảnh, không bịa thêm ảnh.
             GalleryPhotos =
             [
-                new GalleryPhoto("/images/about/gallery-1.jpg", "Không gian nhà hàng Vị An 1"),
-                new GalleryPhoto("/images/about/gallery-2.jpg", "Không gian nhà hàng Vị An 2"),
-                new GalleryPhoto("/images/about/photo-drone.jpg", "Không gian nhà hàng Vị An 3"),
-                new GalleryPhoto("/images/about/gallery-4.jpg", "Không gian nhà hàng Vị An 4"),
-                new GalleryPhoto("/images/about/gallery-5.jpg", "Không gian nhà hàng Vị An 5"),
-                new GalleryPhoto("/images/about/photo-han00052.jpg", "Không gian nhà hàng Vị An 6"),
-                new GalleryPhoto("/images/about/gallery-7.jpg", "Không gian nhà hàng Vị An 7"),
+                new GalleryPhoto("/images/smokinpan/interior-grand-opening.jpg", "Không gian quán Smokin'Pan - ngày khai trương"),
+                new GalleryPhoto("/images/smokinpan/interior-menu-board.jpg", "Không gian quán Smokin'Pan - khu vực dùng bữa"),
             ]
         };
         return View(model);

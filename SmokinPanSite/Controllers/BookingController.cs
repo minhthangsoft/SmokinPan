@@ -40,7 +40,6 @@ public class BookingController : Controller
             FullName = model.FullName,
             Phone = model.Phone,
             Email = model.Email,
-            Branch = model.Branch,
             ReservationDate = model.ReservationDate,
             ReservationTime = model.ReservationTime,
             AdultCount = model.AdultCount,
