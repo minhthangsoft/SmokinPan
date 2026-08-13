@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "smokinpansite",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "SmokinPanSite/SmokinPanSite.csproj", "--launch-profile", "http"],
+      "port": 5080
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 }
 
 <section class="mx-auto max-w-2xl px-4 py-16">
-  <h1 class="text-3xl font-bold text-emerald-900">Liên hệ</h1>
+  <h1 class="font-display text-3xl font-bold text-brand-heading">Liên hệ</h1>
   <p class="mt-2 text-gray-700">Rất vui khi được nhận thông tin của quý khách</p>
 
   <div class="mt-6 rounded bg-gray-50 p-4 text-sm text-gray-700">
@@ -17,7 +17,7 @@
 
   @if (TempData["ContactSuccess"] is true)
   {
-    <div class="mt-6 rounded bg-emerald-100 p-4 text-emerald-800">
+    <div class="mt-6 rounded bg-brand-header/10 p-4 text-brand-heading">
       Cảm ơn quý khách! Tin nhắn đã được gửi, nhà hàng sẽ phản hồi sớm nhất.
     </div>
   }
@@ -50,7 +50,7 @@
       <span asp-validation-for="Message" class="text-sm text-red-600"></span>
     </div>
 
-    <button type="submit" class="rounded bg-emerald-800 px-6 py-3 text-white hover:bg-emerald-700">Gửi liên hệ</button>
+    <button type="submit" class="rounded bg-brand-header px-6 py-3 text-white hover:opacity-90">Gửi liên hệ</button>
   </form>
 </section>
 
