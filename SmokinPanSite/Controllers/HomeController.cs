@@ -9,7 +9,7 @@ namespace SmokinPanSite.Controllers;
 public class HomeController : Controller
 {
     // Xem docs/BUSINESS_REQUIREMENTS.md#trang-chủ cho nội dung gốc.
-    // Last modified: 2026-08-12
+    // Last modified: 2026-08-13
     [HttpGet("/")]
     public IActionResult Index()
     {
@@ -29,6 +29,7 @@ public class HomeController : Controller
                 new CarouselImage("/images/about/photo-han00052.jpg", "Về chúng tôi 4"),
                 new CarouselImage("/images/about/photo-drone.jpg", "Về chúng tôi 5"),
             ],
+            // Site gốc gắn nhầm alt "Gỏi cuốn tôm" cho 3 ảnh này (lỗi nội dung cũ, xem docs/research/BEHAVIORS.md) — dùng alt đúng thay vì lặp lại lỗi.
             SpaceImages =
             [
                 new CarouselImage("/images/home/khong-gian-1.jpg", "Không gian nhà hàng 1"),
