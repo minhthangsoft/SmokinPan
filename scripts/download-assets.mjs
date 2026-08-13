@@ -1,23 +1,29 @@
-import { readFileSync, mkdirSync, existsSync, writeFileSync } from 'node:fs';
+import { readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 const manifest = JSON.parse(readFileSync('docs/research/asset-manifest.json', 'utf8'));
 
 function collectEntries(node, out) {
   if (Array.isArray(node)) {
-    for (const item of node) collectEntries(item, out);
+    node.forEach(item => collectEntries(item, out));
   } else if (node && typeof node === 'object') {
     if (typeof node.src === 'string' && typeof node.localPath === 'string') {
       out.push({ src: node.src, localPath: node.localPath });
     } else {
-      for (const key of Object.keys(node)) collectEntries(node[key], out);
+      Object.values(node).forEach(v => collectEntries(v, out));
     }
   }
 }
 
 const entries = [];
 collectEntries(manifest, entries);
-const unique = [...new Map(entries.map(e => [e.localPath, e])).values()];
+const seen = new Set();
+const unique = entries.filter(e => {
+  const key = e.localPath;
+  if (seen.has(key)) return false;
+  seen.add(key);
+  return true;
+});
 
 async function downloadOne(url, localPath) {
   const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
@@ -28,7 +34,7 @@ async function downloadOne(url, localPath) {
   const buffer = Buffer.from(await res.arrayBuffer());
   const dir = dirname(localPath);
   if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
-  writeFileSync(localPath, buffer);
+  await import('node:fs/promises').then(fs => fs.writeFile(localPath, buffer));
   console.log(`OK: ${url} -> ${localPath}`);
   return true;
 }
