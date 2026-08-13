@@ -59,7 +59,7 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 ## Giai đoạn 4 — Hoàn thiện
 
 - ⬜ Kiểm tra responsive (desktop/tablet/mobile) toàn bộ trang
-- 🔄 Kiểm tra tất cả hành vi tương tác (carousel, lightbox, form validate, admin login) — mỗi task của Visual Rebuild plan chỉ xác nhận qua `dotnet build`/`npm run build:css`, CHƯA thực sự mở browser kiểm tra trực quan (carousel autoplay/dots, lightbox prev-next, mobile nav toggle) — cần một lượt QA trực quan riêng trước khi coi là xong; form validate/admin login đã có sẵn từ Foundation plan
+- ✅ Kiểm tra tất cả hành vi tương tác (carousel, lightbox, form validate, admin login) — đã QA trực quan thật qua dev server (2026-08-13): hero carousel dot click chuyển đúng slide (sau khi sửa lỗi z-index chấm bị đè ở review cuối), testimonial carousel dùng chấm màu brand đúng, lightbox mở/next/close hoạt động đúng trên cả Giới thiệu và Album ảnh (kèm khoá scroll nền + alt text đúng), mobile nav hamburger toggle mở/đóng đúng trạng thái aria-expanded; form validate/admin login đã có sẵn từ Foundation plan
 
 ## Giai đoạn 5 — QA trực quan (Visual QA Diff)
 
