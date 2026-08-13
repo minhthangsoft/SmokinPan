@@ -3,10 +3,21 @@
     ViewData["Title"] = "Trang chủ";
 }
 
-<section class="bg-brand-header/5 px-4 py-16 text-center">
-  <h1 class="font-display text-3xl font-bold text-brand-heading md:text-5xl">Vị An – Cơm ngon tròn vị</h1>
-  <p class="mt-4 text-lg text-brand-body">Nhà hàng cơm Việt, quán cơm gia đình ngon tại Hà Nội.</p>
-  <a href="/dat-ban" class="mt-8 inline-block rounded bg-brand-header px-6 py-3 text-white hover:opacity-90">Đặt bàn</a>
+<section class="carousel relative" data-autoplay-ms="6500">
+  <div class="carousel-track">
+    @foreach (var slide in Model.HeroSlides)
+    {
+      <div class="carousel-slide">
+        <img src="@slide.ImageUrl" alt="@slide.Alt" class="h-[70vh] w-full object-cover" />
+      </div>
+    }
+  </div>
+  <div class="carousel-dots absolute bottom-6 left-1/2 flex -translate-x-1/2 gap-2"></div>
+  <div class="absolute inset-0 flex flex-col items-center justify-center bg-black/20 px-4 text-center">
+    <h1 class="font-display text-3xl font-bold text-white md:text-5xl">Vị An – Cơm ngon tròn vị</h1>
+    <p class="mt-4 text-lg text-white">Nhà hàng cơm Việt, quán cơm gia đình ngon tại Hà Nội.</p>
+    <a href="/dat-ban" class="mt-8 inline-block rounded-md bg-brand-header px-6 py-3 text-white hover:opacity-90">Đặt bàn</a>
+  </div>
 </section>
 
 <section class="mx-auto max-w-4xl px-4 py-16">

@@ -62,3 +62,11 @@
   --color-brand-heading: #6E453B;
   --color-brand-body: #212529;
 }
+
+/* Trạng thái ẩn/hiện slide trong carousel (điều khiển bởi carousel.js). Last modified: 2026-08-13 */
+.carousel-slide {
+  display: none;
+}
+.carousel-slide.is-active {
+  display: block;
+}

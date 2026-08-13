@@ -15,6 +15,12 @@ public class HomeController : Controller
     {
         var model = new HomeViewModel
         {
+            HeroSlides =
+            [
+                new HeroSlide("/images/home/hero-1.jpg", "Vị An đạt Michelin Selected"),
+                new HeroSlide("/images/home/hero-2.jpg", "Vị An đạt Michelin Selected"),
+                new HeroSlide("/images/home/hero-3.jpg", "Đậm đà hương vị cơm Việt"),
+            ],
             Dishes =
             [
                 new DishHighlight("Gà nướng thảo mộc", "Gà được ướp thảo mộc vừa đủ, nướng chậm trên lửa để da vàng giòn, thịt mềm ngọt bên trong, hương lá thơm lan tỏa—mộc mạc mà tinh tế.", "/images/dishes/ga-nuong-thao-moc.jpg"),
