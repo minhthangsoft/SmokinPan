@@ -13,7 +13,8 @@ function initCarousel(root) {
     const dot = document.createElement("button");
     dot.type = "button";
     dot.setAttribute("aria-label", `Slide ${index + 1}`);
-    dot.className = "h-2 w-2 rounded-full bg-white/50 transition-colors";
+    const isLight = root.dataset.dotColor === "brand";
+    dot.className = `h-2 w-2 rounded-full transition-colors ${isLight ? "bg-brand-header/30" : "bg-white/50"}`;
     dot.addEventListener("click", () => goTo(index));
     dotsContainer?.appendChild(dot);
     return dot;
@@ -23,7 +24,8 @@ function initCarousel(root) {
   // Last modified: 2026-08-13
   function show(index) {
     slides.forEach((slide, i) => slide.classList.toggle("is-active", i === index));
-    dots.forEach((dot, i) => dot.classList.toggle("!bg-white", i === index));
+    const activeClass = root.dataset.dotColor === "brand" ? "!bg-brand-header" : "!bg-white";
+    dots.forEach((dot, i) => dot.classList.toggle(activeClass, i === index));
     current = index;
   }
 
