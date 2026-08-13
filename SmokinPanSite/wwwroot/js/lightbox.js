@@ -5,6 +5,8 @@
   let currentIndex = 0;
   let overlay = null;
 
+  // Tạo overlay phóng to ảnh với nút đóng, prev/next, và click nền.
+  // Last modified: 2026-08-13
   function buildOverlay() {
     const el = document.createElement("div");
     el.className = "fixed inset-0 z-[100] hidden items-center justify-center bg-black";
@@ -24,6 +26,8 @@
     return el;
   }
 
+  // Mở lightbox và hiển thị group ảnh từ index được chỉ định.
+  // Last modified: 2026-08-13
   function open(group, index) {
     currentGroup = group;
     currentIndex = index;
@@ -33,15 +37,21 @@
     render();
   }
 
+  // Cập nhật src ảnh phóng to theo currentIndex hiện tại.
+  // Last modified: 2026-08-13
   function render() {
     overlay.querySelector(".lightbox-image").src = currentGroup[currentIndex];
   }
 
+  // Điều hướng ảnh với delta (±1), quay vòng trong group.
+  // Last modified: 2026-08-13
   function step(delta) {
     currentIndex = (currentIndex + delta + currentGroup.length) % currentGroup.length;
     render();
   }
 
+  // Đóng lightbox bằng ẩn overlay.
+  // Last modified: 2026-08-13
   function close() {
     overlay.classList.add("hidden");
     overlay.classList.remove("flex");
