@@ -58,7 +58,7 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 
 ## Giai đoạn 4 — Hoàn thiện
 
-- ⬜ Kiểm tra responsive (desktop/tablet/mobile) toàn bộ trang
+- ✅ Kiểm tra responsive (desktop/tablet/mobile) toàn bộ trang — đã resize viewport thật (390/768/1440px, xác nhận qua `window.innerWidth`) và kiểm tra cả 7 trang: không trang nào tràn ngang (`body.scrollWidth` khớp viewport ở mọi breakpoint). Phát hiện & sửa 2 lỗi: (1) lưới món ăn Trang chủ thiếu `grid-cols-2` ở mobile (mặc định co về 1 cột thay vì 2 cột như site gốc) — đã thêm; (2) gallery Giới thiệu dùng breakpoint `md` (768px) thay vì `lg` (992px) như site gốc thật — đã sửa thành `lg:grid-cols-3`. Xác nhận nav ẩn/hiện đúng tại 992px, dish grid 2→4 cột đúng tại 768px, gallery 1→3 cột đúng tại 992px.
 - ✅ Kiểm tra tất cả hành vi tương tác (carousel, lightbox, form validate, admin login) — đã QA trực quan thật qua dev server (2026-08-13): hero carousel dot click chuyển đúng slide (sau khi sửa lỗi z-index chấm bị đè ở review cuối), testimonial carousel dùng chấm màu brand đúng, lightbox mở/next/close hoạt động đúng trên cả Giới thiệu và Album ảnh (kèm khoá scroll nền + alt text đúng), mobile nav hamburger toggle mở/đóng đúng trạng thái aria-expanded; form validate/admin login đã có sẵn từ Foundation plan
 
 ## Giai đoạn 5 — QA trực quan (Visual QA Diff)
