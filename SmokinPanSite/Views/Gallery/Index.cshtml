@@ -10,7 +10,9 @@
     @foreach (var group in Model.Groups)
     {
       <figure>
-        <img src="/images/gallery/@(group.ImageSlug).jpg" alt="@group.Title" class="aspect-video w-full rounded object-cover bg-gray-200" />
+        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="album-anh" data-lightbox-src="/images/gallery/@(group.ImageSlug).jpg">
+          <img src="/images/gallery/@(group.ImageSlug).jpg" alt="@group.Title" class="aspect-video w-full rounded object-cover bg-gray-200" />
+        </div>
         <figcaption class="mt-2 text-sm text-gray-600">
           @group.Title — Quý khách vui lòng Click Ảnh để xem rõ chi tiết hơn
         </figcaption>
