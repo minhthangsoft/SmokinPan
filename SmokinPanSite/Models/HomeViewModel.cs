@@ -6,7 +6,7 @@ public record CarouselImage(string ImageUrl, string Alt);
 
 public record DishHighlight(string Name, string Description, string ImageUrl);
 
-public record Testimonial(string Quote, string CustomerName, string? Role);
+public record Testimonial(string Quote, string CustomerName, string? Role, string AvatarUrl);
 
 public class HomeViewModel
 {

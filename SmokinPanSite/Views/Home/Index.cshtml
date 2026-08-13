@@ -13,11 +13,6 @@
     }
   </div>
   <div class="carousel-dots absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 gap-2"></div>
-  <div class="absolute inset-0 flex flex-col items-center justify-center bg-black/20 px-4 text-center">
-    <h1 class="font-display text-3xl font-bold text-white md:text-5xl">Vị An – Cơm ngon tròn vị</h1>
-    <p class="mt-4 text-lg text-white">Nhà hàng cơm Việt, quán cơm gia đình ngon tại Hà Nội.</p>
-    <a href="/dat-ban" class="mt-8 inline-block rounded-md bg-brand-header px-6 py-3 text-white hover:opacity-90">Đặt bàn</a>
-  </div>
 </section>
 
 <section class="mx-auto grid max-w-5xl gap-8 px-4 py-16 md:grid-cols-2 md:items-center">
@@ -47,7 +42,7 @@
     @foreach (var dish in Model.Dishes)
     {
       <article>
-        <img src="@dish.ImageUrl" alt="@dish.Name" class="aspect-square w-full rounded object-cover bg-gray-200" />
+        <img src="@dish.ImageUrl" alt="@dish.Name" class="aspect-[1189/1699] w-full object-contain" />
         <h3 class="mt-3 font-semibold text-brand-heading">@dish.Name</h3>
         <p class="mt-1 text-sm text-gray-600">@dish.Description</p>
       </article>
@@ -57,16 +52,11 @@
 
 <section class="mx-auto max-w-4xl px-4 py-16">
   <h2 class="text-center font-display text-2xl font-semibold text-brand-heading">Không gian nhà hàng</h2>
-  <div class="carousel relative mt-8 overflow-hidden rounded" data-autoplay-ms="5000">
-    <div class="carousel-track">
-      @foreach (var img in Model.SpaceImages)
-      {
-        <div class="carousel-slide">
-          <img src="@img.ImageUrl" alt="@img.Alt" class="aspect-video w-full object-cover" />
-        </div>
-      }
-    </div>
-    <div class="carousel-dots absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2"></div>
+  <div class="mt-8 grid gap-6 sm:grid-cols-3">
+    @foreach (var img in Model.SpaceImages)
+    {
+      <img src="@img.ImageUrl" alt="@img.Alt" class="aspect-[3/4] w-full object-contain" />
+    }
   </div>
 </section>
 
@@ -85,7 +75,8 @@
       {
         <div class="carousel-slide">
           <blockquote class="rounded border border-gray-200 p-6 text-center">
-            <p class="text-gray-700">&ldquo;@t.Quote&rdquo;</p>
+            <img src="@t.AvatarUrl" alt="@t.CustomerName" class="mx-auto h-16 w-16 rounded-full object-cover" />
+            <p class="mt-4 text-gray-700">&ldquo;@t.Quote&rdquo;</p>
             <footer class="mt-3 text-sm font-semibold text-brand-heading">
               @t.CustomerName@(t.Role is null ? "" : $" — {t.Role}")
             </footer>
