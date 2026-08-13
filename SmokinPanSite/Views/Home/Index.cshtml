@@ -20,12 +20,25 @@
   </div>
 </section>
 
-<section class="mx-auto max-w-4xl px-4 py-16">
-  <h2 class="text-center font-display text-2xl font-semibold text-brand-heading">Về chúng tôi</h2>
-  <p class="mt-4 text-gray-700">
-    Tại Vị An, triết lý của chúng tôi rất đơn giản: chia sẻ hương vị và văn hóa thưởng thức cơm Việt tới tất cả mọi người.
-    Chúng tôi làm điều này bằng việc sử dụng nguồn nguyên liệu tươi sạch nhất, và chế biến chúng qua đôi tay của những người đầu bếp tận tâm.
-  </p>
+<section class="mx-auto grid max-w-5xl gap-8 px-4 py-16 md:grid-cols-2 md:items-center">
+  <div>
+    <h2 class="font-display text-2xl font-semibold text-brand-heading">Về chúng tôi</h2>
+    <p class="mt-4 text-gray-700">
+      Tại Vị An, triết lý của chúng tôi rất đơn giản: chia sẻ hương vị và văn hóa thưởng thức cơm Việt tới tất cả mọi người.
+      Chúng tôi làm điều này bằng việc sử dụng nguồn nguyên liệu tươi sạch nhất, và chế biến chúng qua đôi tay của những người đầu bếp tận tâm.
+    </p>
+  </div>
+  <div class="carousel relative overflow-hidden rounded" data-autoplay-ms="5000">
+    <div class="carousel-track">
+      @foreach (var img in Model.AboutImages)
+      {
+        <div class="carousel-slide">
+          <img src="@img.ImageUrl" alt="@img.Alt" class="aspect-video w-full object-cover" />
+        </div>
+      }
+    </div>
+    <div class="carousel-dots absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2"></div>
+  </div>
 </section>
 
 <section class="bg-gray-50 px-4 py-16">
@@ -39,6 +52,21 @@
         <p class="mt-1 text-sm text-gray-600">@dish.Description</p>
       </article>
     }
+  </div>
+</section>
+
+<section class="mx-auto max-w-4xl px-4 py-16">
+  <h2 class="text-center font-display text-2xl font-semibold text-brand-heading">Không gian nhà hàng</h2>
+  <div class="carousel relative mt-8 overflow-hidden rounded" data-autoplay-ms="5000">
+    <div class="carousel-track">
+      @foreach (var img in Model.SpaceImages)
+      {
+        <div class="carousel-slide">
+          <img src="@img.ImageUrl" alt="@img.Alt" class="aspect-video w-full object-cover" />
+        </div>
+      }
+    </div>
+    <div class="carousel-dots absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2"></div>
   </div>
 </section>
 

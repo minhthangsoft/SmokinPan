@@ -21,6 +21,20 @@ public class HomeController : Controller
                 new HeroSlide("/images/home/hero-2.jpg", "Vị An đạt Michelin Selected"),
                 new HeroSlide("/images/home/hero-3.jpg", "Đậm đà hương vị cơm Việt"),
             ],
+            AboutImages =
+            [
+                new CarouselImage("/images/about/banner.jpg", "Về chúng tôi 1"),
+                new CarouselImage("/images/about/photo-han00061.jpg", "Về chúng tôi 2"),
+                new CarouselImage("/images/about/photo-han00028.jpg", "Về chúng tôi 3"),
+                new CarouselImage("/images/about/photo-han00052.jpg", "Về chúng tôi 4"),
+                new CarouselImage("/images/about/photo-drone.jpg", "Về chúng tôi 5"),
+            ],
+            SpaceImages =
+            [
+                new CarouselImage("/images/home/khong-gian-1.jpg", "Không gian nhà hàng 1"),
+                new CarouselImage("/images/home/khong-gian-2.jpg", "Không gian nhà hàng 2"),
+                new CarouselImage("/images/home/khong-gian-3.jpg", "Không gian nhà hàng 3"),
+            ],
             Dishes =
             [
                 new DishHighlight("Gà nướng thảo mộc", "Gà được ướp thảo mộc vừa đủ, nướng chậm trên lửa để da vàng giòn, thịt mềm ngọt bên trong, hương lá thơm lan tỏa—mộc mạc mà tinh tế.", "/images/dishes/ga-nuong-thao-moc.jpg"),
