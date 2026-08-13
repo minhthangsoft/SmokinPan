@@ -38,5 +38,13 @@
 ## Bảo mật thông tin
 - Confirmed: heading + exactly 6 Q&A sections, headings match `docs/BUSINESS_REQUIREMENTS.md` verbatim. No structural changes since the 2026-08-12 transcription.
 
-## Responsive Breakpoints
-- Not yet swept — covered in Task 7.
+## Responsive Breakpoints (site-wide)
+
+Determined via Bootstrap's own breakpoint-carrying class names on the live DOM (`navbar-expand-lg`, `col-md-3`) rather than forcing a narrow browser viewport — the real-Chrome window used for this pass wouldn't shrink below ~1536px logical width regardless of `resize_window` calls (likely an OS/window-manager constraint on that session), so this is framework-verified rather than visually re-confirmed at each width. Standard Bootstrap 5 breakpoints apply: `sm` 576px, `md` 768px, `lg` 992px, `xl` 1200px.
+
+- **Header nav:** `navbar navbar-expand-lg` — collapses to hamburger toggler below **992px** (not 768px as a naive guess might assume). `.navbar-toggler` element confirmed present in the DOM.
+- **Dish grid** (Ẩm thực, Trang chủ): `col-6 col-md-3` — 2-col below **768px**, 4-col at/above.
+- **Gallery grid** (Giới thiệu masonry, `item-album-*`): uses `col-lg-4` — likely stacks to single column below **992px**, not independently verified live this pass; apply the same `lg` breakpoint as the nav until proven otherwise.
+- **Testimonial carousel:** Slick.js-driven: slide-count-per-view for tablet/mobile not independently verified live this pass (real-viewport resize was unreliable in this session) — assume Slick's own responsive `breakpoint` config reduces visible slides at typical `sm`/`md` widths; confirm with a live resize pass in a follow-up session before finalizing the rebuild's carousel config.
+
+**Known gap:** this pass could not visually re-verify mobile-width (390px) rendering due to the real-Chrome window resize limitation noted above — the class-name evidence above is solid but a follow-up visual check at true mobile width (e.g. via the in-app browser pane's `resize_window`, which worked correctly for the earlier 1440×900 desktop views in this same project) is recommended before Giai đoạn 5 (QA trực quan).
