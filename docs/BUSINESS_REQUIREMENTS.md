@@ -30,9 +30,9 @@ Tài liệu này mô tả nghiệp vụ thực tế của từng trang/chức n�
 
 ## Trang Thực đơn (`/thuc-don`)
 
-- **Nghiệp vụ hiện tại: trang stub** — chỉ có tiêu đề "Thực đơn", chưa có món ăn nào được liệt kê (đúng thực trạng site gốc tại thời điểm khảo sát 2026-08-12).
-- Site gốc dùng nền tảng có giỏ hàng (WooCommerce) nhưng không có sản phẩm nào hiển thị → clone chỉ giữ UI icon giỏ hàng ở header (rỗng), **không xây dựng logic e-commerce/checkout thật**.
-- Nếu sau này chủ nhà hàng cung cấp danh sách món thật, cần bổ sung nghiệp vụ hiển thị món ăn vào trang này (hiện chưa nằm trong phạm vi).
+- **Cập nhật 2026-08-13:** site gốc đã có thực đơn đầy đủ (khác với thực trạng "stub" khảo sát ngày 2026-08-12) — quyết định mở rộng scope để khớp site gốc.
+- **Nghiệp vụ thật của site gốc:** thực đơn được trình bày dưới dạng **8 ảnh trang thực đơn đã scan/thiết kế sẵn** (không phải bảng giá dạng text/HTML) — clone hiển thị lại đúng 8 ảnh này theo dạng lưới ảnh (2 cột), không dựng bảng giá bằng text.
+- Site gốc dùng nền tảng có giỏ hàng (WooCommerce) nhưng không có sản phẩm nào hiển thị dạng sản phẩm thật → clone chỉ giữ UI icon giỏ hàng ở header (rỗng), **không xây dựng logic e-commerce/checkout thật**.
 
 ## Trang Đặt bàn (`/dat-ban`)
 

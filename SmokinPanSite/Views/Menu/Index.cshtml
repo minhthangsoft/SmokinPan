@@ -1,7 +1,15 @@
+@model IEnumerable<string>
+
 @{
     ViewData["Title"] = "Thực đơn";
 }
 
-<section class="mx-auto max-w-3xl px-4 py-24 text-center">
-  <h1 class="text-3xl font-bold text-emerald-900">Thực đơn</h1>
+<section class="mx-auto max-w-5xl px-4 py-16">
+  <h1 class="text-center font-display text-3xl font-bold text-brand-heading">Thực đơn</h1>
+  <div class="mt-8 grid gap-6 sm:grid-cols-2">
+    @foreach (var pageNum in Model)
+    {
+      <img src="/images/menu/page-@(pageNum).jpg" alt="Thực đơn trang @pageNum" class="w-full rounded shadow bg-gray-200" />
+    }
+  </div>
 </section>

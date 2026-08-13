@@ -26,8 +26,8 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 - ✅ Sweep hành vi: scroll (header không đổi khi scroll), hover, click (carousel, lightbox), responsive breakpoint (nav collapse tại 992px, dish grid tại 768px — xem ghi chú "Known gap" trong BEHAVIORS.md về việc chưa resize được viewport thật xuống 390px)
 - ✅ Liệt kê toàn bộ ảnh/asset cần tải về + đã tải thật (39 file ảnh + favicon + logo vào `SmokinPanSite/wwwroot/images/`)
 - ✅ Ghi lại `docs/research/BEHAVIORS.md` (hành vi/animation)
-- **Phát hiện cần người dùng quyết định:** `/thuc-don/` trên site thật hiện có thực đơn đầy đủ (nhiều danh mục + giá), không còn là trang chỉ có tiêu đề như giả định ban đầu trong `CLAUDE.md`. Chưa tự ý mở rộng phạm vi — xem `docs/research/BEHAVIORS.md` mục "Thực đơn".
-- **Phát hiện:** `/lien-he/` trên site thật không có form liên hệ (chỉ có thông tin + bản đồ) — form liên hệ trong dự án này là tính năng chủ động thêm vào (đã chốt phạm vi từ trước), không phải sao chép từ site gốc.
+- **Đã quyết định (2026-08-13):** `/thuc-don/` mở rộng scope để khớp site gốc — site gốc hiển thị thực đơn dưới dạng **8 ảnh trang đã scan sẵn** (không phải bảng giá text). Đã tải 8 ảnh về `wwwroot/images/menu/`, cập nhật `CLAUDE.md`/`BUSINESS_REQUIREMENTS.md`, xây lại `MenuController`/`Views/Menu/Index.cshtml` để hiển thị dạng lưới ảnh.
+- **Đã xác nhận:** `/lien-he/` trên site thật không có form liên hệ (chỉ có thông tin + bản đồ) — form liên hệ trong dự án này là tính năng chủ động thêm vào (đã chốt phạm vi từ trước), không phải sao chép từ site gốc. Giữ nguyên như đã thiết kế.
 
 ## Giai đoạn 2 — Nền tảng dự án (Foundation)
 
@@ -36,8 +36,9 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 - ✅ Cấu hình EF Core + connection string SQL Server
 - ✅ Migration đầu tiên: `BookingRequest`, `ContactMessage`
 - ✅ Cấu hình Cookie Authentication cho admin
-- ⬜ Tải font thật, cấu hình trong CSS (chờ Giai đoạn 1 trích xuất font — Tailwind hiện dùng font mặc định)
-- ⬜ Tải ảnh/asset chung (logo, favicon) vào `wwwroot/images/` (chờ Giai đoạn 1 trích xuất asset — `wwwroot/images/` chưa tồn tại)
+- ✅ Tải font thật (Inter, Be Vietnam Pro — thay thế miễn phí, xem ghi chú giấy phép ở Giai đoạn 1) vào `wwwroot/fonts/`
+- ✅ Tải ảnh/asset chung (logo, favicon) vào `wwwroot/images/` + `wwwroot/favicon.ico`
+- ✅ Cấu hình font/màu thật trong `Styles/input.css` (Tailwind v4 `@theme` + `@font-face`: `--font-sans`/`--font-display`, `--color-brand-header/footer/heading/body`), áp dụng vào `_Layout`/`_Header`/`_Footer` + 7 trang public. Đã kiểm tra trực quan qua dev server — phát hiện và sửa lỗi nền `<body>` trong suốt bị trình duyệt tô đen theo dark mode OS (thêm `bg-white` tường minh).
 - ✅ `dotnet build` pass lần đầu
 
 ## Giai đoạn 3 — Xây từng trang
@@ -45,7 +46,7 @@ Cập nhật file này mỗi khi hoàn thành một việc — đây là nguồn
 - ✅ Layout chung: `_Layout`, `_Header`, `_Footer` (icon giỏ hàng chỉ là nút UI, chưa có `_CartDrawer`/`_Lightbox` riêng — chờ Giai đoạn 1 trích xuất ảnh trước khi xây các component này)
 - ✅ Trang chủ (`/`)
 - ✅ Giới thiệu (`/gioi-thieu`)
-- ✅ Thực đơn (`/thuc-don`) — stub
+- ✅ Thực đơn (`/thuc-don`) — hiển thị 8 ảnh trang thực đơn thật (xem quyết định 2026-08-13 ở Giai đoạn 1)
 - ✅ Đặt bàn (`/dat-ban`) — form + lưu DB
 - ✅ Album ảnh (`/album-anh`)
 - ✅ Liên hệ (`/lien-he`) — form + lưu DB

@@ -11,7 +11,7 @@ Clone pixel-perfect website https://nhahangvian.com/ (Nhà hàng Vị An) bằng
 
 ## Phạm vi đã chốt (không tự ý mở rộng)
 
-- 7 trang: Trang chủ, Giới thiệu, Thực đơn (stub), Đặt bàn, Album ảnh, Liên hệ, Bảo mật thông tin
+- 7 trang: Trang chủ, Giới thiệu, Thực đơn (đầy đủ danh mục/món/giá — khớp site gốc hiện tại, quyết định 2026-08-13, không phải giỏ hàng/đặt món thật), Đặt bàn, Album ảnh, Liên hệ, Bảo mật thông tin
 - Form Đặt bàn & Liên hệ: lưu SQL Server thật, **không** gửi email
 - Admin (`/admin/*`): xem danh sách đặt bàn/liên hệ, 1 tài khoản, Cookie Authentication
 - **Không** làm: e-commerce/giỏ hàng thật, gửi email, bản tiếng Anh thật, tìm kiếm thật, nhiều admin, CMS
