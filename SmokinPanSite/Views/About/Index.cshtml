@@ -1,3 +1,5 @@
+@model AboutViewModel
+
 @{
     ViewData["Title"] = "Giới thiệu";
 }
@@ -29,4 +31,37 @@
     và không gian đặc biệt nơi đây. Chúc Quý khách ngon miệng và mong rằng Vị An sẽ là điểm đến quen thuộc của bạn trong thời gian tới.
     Xin cảm ơn!
   </p>
+
+  <h2 class="mt-12 text-center font-display text-2xl font-semibold text-brand-heading">Không gian nhà hàng</h2>
+  <div class="mt-8 grid gap-4 md:grid-cols-3">
+    <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[0].ImageUrl">
+      <img src="@Model.GalleryPhotos[0].ImageUrl" alt="@Model.GalleryPhotos[0].Alt" class="h-full w-full rounded object-cover" />
+    </div>
+    <div class="grid grid-rows-2 gap-4">
+      <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[1].ImageUrl">
+        <img src="@Model.GalleryPhotos[1].ImageUrl" alt="@Model.GalleryPhotos[1].Alt" class="h-full w-full rounded object-cover" />
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[2].ImageUrl">
+          <img src="@Model.GalleryPhotos[2].ImageUrl" alt="@Model.GalleryPhotos[2].Alt" class="h-full w-full rounded object-cover" />
+        </div>
+        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[3].ImageUrl">
+          <img src="@Model.GalleryPhotos[3].ImageUrl" alt="@Model.GalleryPhotos[3].Alt" class="h-full w-full rounded object-cover" />
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-rows-2 gap-4">
+      <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[4].ImageUrl">
+        <img src="@Model.GalleryPhotos[4].ImageUrl" alt="@Model.GalleryPhotos[4].Alt" class="h-full w-full rounded object-cover" />
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[5].ImageUrl">
+          <img src="@Model.GalleryPhotos[5].ImageUrl" alt="@Model.GalleryPhotos[5].Alt" class="h-full w-full rounded object-cover" />
+        </div>
+        <div class="lightbox-trigger cursor-pointer" data-lightbox-group="gioi-thieu" data-lightbox-src="@Model.GalleryPhotos[6].ImageUrl">
+          <img src="@Model.GalleryPhotos[6].ImageUrl" alt="@Model.GalleryPhotos[6].Alt" class="h-full w-full rounded object-cover" />
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
